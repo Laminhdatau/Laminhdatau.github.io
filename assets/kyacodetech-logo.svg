@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 320" width="100%" height="100%">
+  <defs>
+    <linearGradient id="kyaBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="50%" stop-color="#1e1b4b" />
+      <stop offset="100%" stop-color="#090d16" />
+    </linearGradient>
+    <linearGradient id="kyaAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06b6d4" />
+      <stop offset="50%" stop-color="#3b82f6" />
+      <stop offset="100%" stop-color="#8b5cf6" />
+    </linearGradient>
+    <linearGradient id="codeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3b82f6" />
+      <stop offset="100%" stop-color="#06b6d4" />
+    </linearGradient>
+    <linearGradient id="techGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10b981" />
+      <stop offset="100%" stop-color="#06b6d4" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background Card -->
+  <rect width="540" height="320" rx="20" fill="url(#kyaBg)" stroke="#334155" stroke-width="1.5" />
+
+  <!-- Circuit Pattern Background -->
+  <g stroke="url(#techGrad)" stroke-opacity="0.2" stroke-width="1.5" fill="none">
+    <path d="M 30 40 H 120 L 140 60 H 180" />
+    <circle cx="180" cy="60" r="3.5" fill="#10b981" />
+
+    <path d="M 30 140 H 80 L 100 160 H 150 V 220" />
+    <circle cx="150" cy="220" r="3.5" fill="#06b6d4" />
+
+    <path d="M 510 40 H 420 L 400 60 H 360" />
+    <circle cx="360" cy="60" r="3.5" fill="#3b82f6" />
+
+    <path d="M 510 260 H 440 L 410 230 H 350" />
+    <circle cx="350" cy="230" r="3.5" fill="#8b5cf6" />
+  </g>
+
+  <!-- Central Dual-Pillar Emblem: Chip + Code Tag -->
+  <g transform="translate(220, 25)">
+    <!-- IC Outer Frame -->
+    <rect x="0" y="0" width="100" height="85" rx="14" fill="#1e293b" stroke="url(#kyaAccent)" stroke-width="2" />
+    
+    <!-- IC Left Pins -->
+    <line x1="-15" y1="20" x2="0" y2="20" stroke="#94a3b8" stroke-width="2.5" />
+    <line x1="-15" y1="42" x2="0" y2="42" stroke="#94a3b8" stroke-width="2.5" />
+    <line x1="-15" y1="65" x2="0" y2="65" stroke="#94a3b8" stroke-width="2.5" />
+
+    <!-- IC Right Pins -->
+    <line x1="100" y1="20" x2="115" y2="20" stroke="#94a3b8" stroke-width="2.5" />
+    <line x1="100" y1="42" x2="115" y2="42" stroke="#94a3b8" stroke-width="2.5" />
+    <line x1="100" y1="65" x2="115" y2="65" stroke="#94a3b8" stroke-width="2.5" />
+
+    <!-- Core Display -->
+    <rect x="18" y="16" width="64" height="52" rx="8" fill="#090d16" />
+    <text x="50" y="47" text-anchor="middle" fill="#38bdf8" font-family="'Fira Code', monospace" font-size="18" font-weight="800">&lt;KYA/&gt;</text>
+  </g>
+
+  <!-- Brand Typography -->
+  <text x="270" y="145" text-anchor="middle" fill="#f8fafc" font-family="'Plus Jakarta Sans', sans-serif" font-weight="900" font-size="26" letter-spacing="3">KYACODETECH</text>
+  <text x="270" y="170" text-anchor="middle" fill="url(#kyaAccent)" font-family="'Plus Jakarta Sans', sans-serif" font-weight="700" font-size="12" letter-spacing="3">APP DEVELOPMENT &#8226; HARDWARE SERVICE</text>
+
+  <!-- Two Pillar Badges / Cards inside Graphic -->
+  <!-- Pillar 1: Software & Apps -->
+  <g transform="translate(30, 195)">
+    <rect width="230" height="95" rx="12" fill="#131c2e" stroke="#1e293b" stroke-width="1.2" />
+    <circle cx="28" cy="28" r="14" fill="#1e3a8a" />
+    <text x="28" y="33" text-anchor="middle" fill="#60a5fa" font-size="13">💻</text>
+    <text x="50" y="27" fill="#60a5fa" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="800">DIGITAL &amp; APPS</text>
+    <text x="50" y="42" fill="#94a3b8" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" font-weight="500">Jasa Pembuatan Software</text>
+    
+    <text x="18" y="66" fill="#cbd5e1" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.5" font-weight="600">&#8226; Web App &#8226; Mobile Flutter</text>
+    <text x="18" y="82" fill="#cbd5e1" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.5" font-weight="600">&#8226; Desktop POS &#8226; WA Bot/CSAI</text>
+  </g>
+
+  <!-- Pillar 2: Hardware & Electronics -->
+  <g transform="translate(280, 195)">
+    <rect width="230" height="95" rx="12" fill="#131c2e" stroke="#1e293b" stroke-width="1.2" />
+    <circle cx="28" cy="28" r="14" fill="#064e3b" />
+    <text x="28" y="33" text-anchor="middle" fill="#34d399" font-size="13">⚡</text>
+    <text x="50" y="27" fill="#34d399" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="800">HARDWARE &amp; REPAIR</text>
+    <text x="50" y="42" fill="#94a3b8" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" font-weight="500">Servis Elektronik Presisi</text>
+    
+    <text x="18" y="66" fill="#cbd5e1" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.5" font-weight="600">&#8226; Smartphone &#8226; PC / Laptop</text>
+    <text x="18" y="82" fill="#cbd5e1" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.5" font-weight="600">&#8226; Sound/Speaker &#8226; Kulkas/Mesin</text>
+  </g>
+</svg>

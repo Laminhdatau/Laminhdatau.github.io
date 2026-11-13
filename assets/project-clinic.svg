@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%">
+  <defs>
+    <linearGradient id="clinicBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#042f2e" />
+      <stop offset="50%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#134e4a" />
+    </linearGradient>
+    <linearGradient id="clinicTeal" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#14b8a6" />
+      <stop offset="100%" stop-color="#06b6d4" />
+    </linearGradient>
+    <linearGradient id="cardClinic" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.9" />
+    </linearGradient>
+    <filter id="shadowClinic" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#000" flood-opacity="0.45" />
+    </filter>
+  </defs>
+
+  <rect width="800" height="500" rx="20" fill="url(#clinicBg)" />
+
+  <!-- Subtle Medical Cross Background Grid Pattern -->
+  <g stroke="#14b8a6" stroke-opacity="0.08" stroke-width="1.5">
+    <path d="M100 80 h30 v-15 h15 v15 h30 v15 h-30 v30 h-15 v-30 h-30 z" fill="none" />
+    <path d="M700 380 h30 v-15 h15 v15 h30 v15 h-30 v30 h-15 v-30 h-30 z" fill="none" />
+    <line x1="0" y1="250" x2="800" y2="250" stroke-opacity="0.04" />
+    <line x1="400" y1="0" x2="400" y2="500" stroke-opacity="0.04" />
+  </g>
+
+  <!-- Browser Window Mockup -->
+  <g filter="url(#shadowClinic)">
+    <rect x="70" y="50" width="660" height="400" rx="14" fill="#0f172a" stroke="#334155" stroke-width="1.5" />
+    <!-- Titlebar -->
+    <path d="M 70 64 A 14 14 0 0 1 84 50 L 716 50 A 14 14 0 0 1 730 64 L 730 92 L 70 92 Z" fill="#1e293b" />
+    <circle cx="95" cy="71" r="6" fill="#ef4444" />
+    <circle cx="115" cy="71" r="6" fill="#f59e0b" />
+    <circle cx="135" cy="71" r="6" fill="#10b981" />
+
+    <!-- URL Bar -->
+    <rect x="170" y="60" width="370" height="22" rx="6" fill="#0f172a" />
+    <text x="210" y="75" fill="#94a3b8" font-family="'Segoe UI', Roboto, sans-serif" font-size="11">https://klinik-care.klikdata.id/dashboard</text>
+    <circle cx="185" cy="71" r="4" fill="#14b8a6" />
+
+    <!-- Mockup App Header -->
+    <rect x="70" y="92" width="660" height="52" fill="#1e293b" stroke="#334155" stroke-width="1" />
+    <rect x="95" y="108" width="22" height="22" rx="5" fill="url(#clinicTeal)" />
+    <text x="101" y="124" fill="#fff" font-family="'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="900">+</text>
+    <text x="128" y="122" fill="#f8fafc" font-family="'Segoe UI', Roboto, sans-serif" font-weight="700" font-size="14">KLIKDATA MEDIKA</text>
+    <text x="270" y="122" fill="#94a3b8" font-family="'Segoe UI', Roboto, sans-serif" font-size="12">Sistem Informasi Manajemen Klinik</text>
+    <text x="610" y="122" fill="#14b8a6" font-family="'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600">● Live Connected</text>
+
+    <!-- Sidebar -->
+    <rect x="70" y="144" width="145" height="306" fill="#1e293b" opacity="0.6" />
+    <rect x="82" y="165" width="120" height="28" rx="6" fill="url(#clinicTeal)" opacity="0.2" />
+    <text x="96" y="183" fill="#2dd4bf" font-family="'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="700">🏥 Pendaftaran</text>
+    <text x="96" y="218" fill="#94a3b8" font-family="'Segoe UI', Roboto, sans-serif" font-size="11">🩺 Rekam Medis</text>
+    <text x="96" y="253" fill="#94a3b8" font-family="'Segoe UI', Roboto, sans-serif" font-size="11">💊 Farmasi & Obat</text>
+    <text x="96" y="288" fill="#94a3b8" font-family="'Segoe UI', Roboto, sans-serif" font-size="11">💳 Kasir & Billing</text>
+    <text x="96" y="323" fill="#94a3b8" font-family="'Segoe UI', Roboto, sans-serif" font-size="11">📈 Statistik Pasien</text>
+
+    <!-- Content Area: Metrics -->
+    <!-- Card 1 -->
+    <rect x="235" y="165" width="145" height="70" rx="10" fill="url(#cardClinic)" stroke="#334155" stroke-width="1" />
+    <text x="250" y="188" fill="#94a3b8" font-family="'Segoe UI', Roboto, sans-serif" font-size="11">Kunjungan Hari Ini</text>
+    <text x="250" y="220" fill="#2dd4bf" font-family="'Segoe UI', Roboto, sans-serif" font-weight="800" font-size="22">142 Pasien</text>
+
+    <!-- Card 2 -->
+    <rect x="395" y="165" width="145" height="70" rx="10" fill="url(#cardClinic)" stroke="#334155" stroke-width="1" />
+    <text x="410" y="188" fill="#94a3b8" font-family="'Segoe UI', Roboto, sans-serif" font-size="11">Antrian Sedang Dilayani</text>
+    <text x="410" y="220" fill="#38bdf8" font-family="'Segoe UI', Roboto, sans-serif" font-weight="800" font-size="22">18 Poli Umum</text>
+
+    <!-- Card 3 -->
+    <rect x="555" y="165" width="150" height="70" rx="10" fill="url(#cardClinic)" stroke="#334155" stroke-width="1" />
+    <text x="570" y="188" fill="#94a3b8" font-family="'Segoe UI', Roboto, sans-serif" font-size="11">Supabase Realtime</text>
+    <text x="570" y="220" fill="#a78bfa" font-family="'Segoe UI', Roboto, sans-serif" font-weight="800" font-size="22">PostgreSQL</text>
+
+    <!-- Table of Medical Records -->
+    <rect x="235" y="255" width="470" height="32" rx="6" fill="#1e293b" />
+    <text x="250" y="275" fill="#e2e8f0" font-family="'Segoe UI', Roboto, sans-serif" font-weight="600" font-size="11">No. RM</text>
+    <text x="330" y="275" fill="#e2e8f0" font-family="'Segoe UI', Roboto, sans-serif" font-weight="600" font-size="11">Nama Pasien</text>
+    <text x="460" y="275" fill="#e2e8f0" font-family="'Segoe UI', Roboto, sans-serif" font-weight="600" font-size="11">Poli Tujuan</text>
+    <text x="560" y="275" fill="#e2e8f0" font-family="'Segoe UI', Roboto, sans-serif" font-weight="600" font-size="11">Dokter</text>
+    <text x="645" y="275" fill="#e2e8f0" font-family="'Segoe UI', Roboto, sans-serif" font-weight="600" font-size="11">Status</text>
+
+    <!-- Row 1 -->
+    <line x1="235" y1="322" x2="705" y2="322" stroke="#334155" stroke-width="1" />
+    <text x="250" y="312" fill="#2dd4bf" font-family="'Fira Code', monospace" font-size="11">RM-2026-081</text>
+    <text x="330" y="312" fill="#f8fafc" font-family="'Segoe UI', Roboto, sans-serif" font-size="11">Ahmad Rasyid</text>
+    <text x="460" y="312" fill="#94a3b8" font-family="'Segoe UI', Roboto, sans-serif" font-size="11">Poli Gigi & Mulut</text>
+    <text x="560" y="312" fill="#94a3b8" font-family="'Segoe UI', Roboto, sans-serif" font-size="11">drg. Fathur</text>
+    <rect x="640" y="299" width="55" height="18" rx="4" fill="#065f46" />
+    <text x="647" y="312" fill="#6ee7b7" font-family="'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600">Selesai</text>
+
+    <!-- Row 2 -->
+    <line x1="235" y1="360" x2="705" y2="360" stroke="#334155" stroke-width="1" />
+    <text x="250" y="350" fill="#2dd4bf" font-family="'Fira Code', monospace" font-size="11">RM-2026-082</text>
+    <text x="330" y="350" fill="#f8fafc" font-family="'Segoe UI', Roboto, sans-serif" font-size="11">Siti Nurhaliza</text>
+    <text x="460" y="350" fill="#94a3b8" font-family="'Segoe UI', Roboto, sans-serif" font-size="11">Poli Umum</text>
+    <text x="560" y="350" fill="#94a3b8" font-family="'Segoe UI', Roboto, sans-serif" font-size="11">dr. Anisa, Sp.A</text>
+    <rect x="640" y="337" width="55" height="18" rx="4" fill="#854d0e" />
+    <text x="645" y="350" fill="#fde047" font-family="'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600">Pemeriksaan</text>
+
+    <!-- Row 3 -->
+    <line x1="235" y1="398" x2="705" y2="398" stroke="#334155" stroke-width="1" />
+    <text x="250" y="388" fill="#2dd4bf" font-family="'Fira Code', monospace" font-size="11">RM-2026-083</text>
+    <text x="330" y="388" fill="#f8fafc" font-family="'Segoe UI', Roboto, sans-serif" font-size="11">Hendra Pratama</text>
+    <text x="460" y="388" fill="#94a3b8" font-family="'Segoe UI', Roboto, sans-serif" font-size="11">Laboratorium</text>
+    <text x="560" y="388" fill="#94a3b8" font-family="'Segoe UI', Roboto, sans-serif" font-size="11">Petugas Lab</text>
+    <rect x="640" y="375" width="55" height="18" rx="4" fill="#1e3a8a" />
+    <text x="648" y="388" fill="#93c5fd" font-family="'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600">Antrian</text>
+
+    <!-- Tech Stack Pill Badges inside Mockup footer -->
+    <rect x="235" y="416" width="75" height="22" rx="11" fill="#0f172a" stroke="#fff" stroke-width="1" />
+    <text x="247" y="431" fill="#fff" font-family="'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="700">Next.js</text>
+
+    <rect x="318" y="416" width="105" height="22" rx="11" fill="#0f172a" stroke="#06b6d4" stroke-width="1" />
+    <text x="328" y="431" fill="#38bdf8" font-family="'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="700">Tailwind CSS</text>
+
+    <rect x="431" y="416" width="95" height="22" rx="11" fill="#0f172a" stroke="#10b981" stroke-width="1" />
+    <text x="443" y="431" fill="#34d399" font-family="'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="700">Supabase</text>
+
+    <rect x="534" y="416" width="105" height="22" rx="11" fill="#0f172a" stroke="#3b82f6" stroke-width="1" />
+    <text x="545" y="431" fill="#60a5fa" font-family="'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="700">PostgreSQL</text>
+  </g>
+</svg>

@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d16" />
+      <stop offset="50%" stop-color="#111827" />
+      <stop offset="100%" stop-color="#1e1b4b" />
+    </linearGradient>
+    <linearGradient id="codeGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981" />
+      <stop offset="100%" stop-color="#06b6d4" />
+    </linearGradient>
+    <filter id="shadow2" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#000" flood-opacity="0.4" />
+    </filter>
+  </defs>
+
+  <rect width="800" height="500" rx="20" fill="url(#bgGrad2)" />
+
+  <!-- Code Terminal Window -->
+  <g filter="url(#shadow2)">
+    <rect x="70" y="50" width="660" height="400" rx="14" fill="#0b0f19" stroke="#1f2937" stroke-width="1.5" />
+    <!-- Titlebar -->
+    <path d="M 70 64 A 14 14 0 0 1 84 50 L 716 50 A 14 14 0 0 1 730 64 L 730 92 L 70 92 Z" fill="#131c2e" />
+    <circle cx="95" cy="71" r="6" fill="#ef4444" />
+    <circle cx="115" cy="71" r="6" fill="#f59e0b" />
+    <circle cx="135" cy="71" r="6" fill="#10b981" />
+    <text x="310" y="75" fill="#9ca3af" font-family="'Fira Code', 'Courier New', monospace" font-size="12">api-server.ts — KlikDigital Core</text>
+
+    <!-- Terminal Code lines -->
+    <g font-family="'Fira Code', Consolas, 'Courier New', monospace" font-size="13">
+      <text x="100" y="130" fill="#6b7280">01</text>
+      <text x="135" y="130" fill="#f43f5e">import</text>
+      <text x="190" y="130" fill="#e5e7eb">{ Router, Request, Response } </text>
+      <text x="430" y="130" fill="#f43f5e">from</text>
+      <text x="475" y="130" fill="#a7f3d0">'@core/server'</text>
+
+      <text x="100" y="160" fill="#6b7280">02</text>
+      <text x="135" y="160" fill="#f43f5e">import</text>
+      <text x="190" y="160" fill="#e5e7eb">{ authenticateToken, rateLimit } </text>
+      <text x="475" y="160" fill="#f43f5e">from</text>
+      <text x="520" y="160" fill="#a7f3d0">'@middleware'</text>
+
+      <text x="100" y="200" fill="#6b7280">03</text>
+      <text x="135" y="200" fill="#60a5fa">const</text>
+      <text x="185" y="200" fill="#fbbf24">apiRouter</text>
+      <text x="270" y="200" fill="#e5e7eb">= Router();</text>
+
+      <text x="100" y="240" fill="#6b7280">04</text>
+      <text x="135" y="240" fill="#6b7280">// Secure Endpoint: Get Protected Data</text>
+
+      <text x="100" y="270" fill="#6b7280">05</text>
+      <text x="135" y="270" fill="#fbbf24">apiRouter</text>
+      <text x="210" y="270" fill="#e5e7eb">.</text>
+      <text x="220" y="270" fill="#38bdf8">get</text>
+      <text x="245" y="270" fill="#e5e7eb">(</text>
+      <text x="255" y="270" fill="#a7f3d0">'/v1/resources'</text>
+      <text x="390" y="270" fill="#e5e7eb">, authenticateToken, </text>
+      <text x="560" y="270" fill="#60a5fa">async</text>
+      <text x="605" y="270" fill="#e5e7eb">(req, res) => {</text>
+
+      <text x="100" y="300" fill="#6b7280">06</text>
+      <text x="160" y="300" fill="#60a5fa">const</text>
+      <text x="210" y="300" fill="#e5e7eb">data = </text>
+      <text x="270" y="300" fill="#60a5fa">await</text>
+      <text x="320" y="300" fill="#38bdf8">ResourceService</text>
+      <text x="445" y="300" fill="#e5e7eb">.</text>
+      <text x="455" y="300" fill="#38bdf8">fetchAllOptimized</text>
+      <text x="595" y="300" fill="#e5e7eb">(req.user.id);</text>
+
+      <text x="100" y="330" fill="#6b7280">07</text>
+      <text x="160" y="330" fill="#f43f5e">return</text>
+      <text x="215" y="330" fill="#e5e7eb">res.</text>
+      <text x="245" y="330" fill="#38bdf8">status</text>
+      <text x="295" y="330" fill="#e5e7eb">(200).</text>
+      <text x="345" y="330" fill="#38bdf8">json</text>
+      <text x="375" y="330" fill="#e5e7eb">({ status: </text>
+      <text x="480" y="330" fill="#a7f3d0">'SUCCESS'</text>
+      <text x="555" y="330" fill="#e5e7eb">, latency: </text>
+      <text x="640" y="330" fill="#a7f3d0">'14ms'</text>
+      <text x="685" y="330" fill="#e5e7eb"> });</text>
+
+      <text x="100" y="360" fill="#6b7280">08</text>
+      <text x="135" y="360" fill="#e5e7eb">});</text>
+    </g>
+
+    <!-- Response Pill Bar -->
+    <rect x="100" y="390" width="590" height="38" rx="8" fill="#131c2e" stroke="#1f2937" stroke-width="1" />
+    <circle cx="125" cy="409" r="5" fill="#10b981" />
+    <text x="140" y="413" fill="#34d399" font-family="'Fira Code', monospace" font-size="12" font-weight="600">GET 200 OK</text>
+    <text x="250" y="413" fill="#9ca3af" font-family="'Fira Code', monospace" font-size="11">Time: 14ms</text>
+    <text x="360" y="413" fill="#9ca3af" font-family="'Fira Code', monospace" font-size="11">Size: 1.4 KB</text>
+    <text x="470" y="413" fill="#60a5fa" font-family="'Fira Code', monospace" font-size="11">JWT Verified</text>
+    <text x="590" y="413" fill="#a78bfa" font-family="'Fira Code', monospace" font-size="11">Redis Cached</text>
+  </g>
+</svg>
