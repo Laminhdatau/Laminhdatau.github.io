@@ -1,1338 +1,476 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="id">
-
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-  <meta name="description"
-    content="Portofolio Personal Lamin H. Datau (Dev.Minjeey) — Junior Fullstack Developer (Next.js, Tailwind CSS, Laravel, Supabase, Flutter) & Founder KYACODETECH (Jasa Pembuatan Aplikasi Digital & Servis Elektronik)." />
-  <meta name="author" content="Lamin H. Datau" />
-  <meta name="keywords"
-    content="Lamin H Datau, Dev.Minjeey, KYACODETECH, Jasa Pembuatan Aplikasi, Fullstack Developer, Next.js, Tailwind CSS, Flutter Mobile, Servis Elektronik, Laravel, Supabase, Gorontalo" />
-
-  <!-- Open Graph Meta Tags -->
-  <meta property="og:title" content="Lamin H. Datau (Dev.Minjeey) — Fullstack Developer &amp; Founder KYACODETECH" />
-  <meta property="og:description"
-    content="Eksplorasi karya Fullstack Web, Mobile Apps, dan solusi teknologi KYACODETECH (Software Development &amp; Hardware Service) oleh Lamin H. Datau." />
-  <meta property="og:image" content="assets/profile.png" />
-  <meta property="og:type" content="website" />
-
-  <title>Lamin H. Datau || Dev.Minjeey &bull; Fullstack &amp; Founder KYACODETECH</title>
-
-  <!-- Favicon-->
-  <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
-
-  <!-- Google Font: Plus Jakarta Sans & JetBrains/Fira Code -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800;900&family=Fira+Code:wght@400;500;600&display=swap"
-    rel="stylesheet" />
-
-  <!-- Bootstrap Icons -->
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet" />
-
-  <!-- Core Theme CSS (Bootstrap 5) -->
-  <link href="css/styles.css" rel="stylesheet" />
-
-  <!-- Fresh White Personal Brand Custom Stylesheet -->
-  <link href="css/custom.css" rel="stylesheet" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lamin H. Datau — Fullstack Developer &amp; Pendiri KYACODETECH</title>
+  <meta name="description" content="Portofolio Lamin H. Datau (Dev.Minjeey), pengembang aplikasi di Gorontalo. Lihat KYAPOS3, aplikasi kasir gratis siap pakai, serta kontribusi pada SIMRS Khanza, E-Kinerja, dan SIMPEG.">
+  <meta name="author" content="Lamin H. Datau">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:title" content="Lamin H. Datau — Dev.Minjeey">
+  <meta property="og:description" content="Karya dan pengalaman saya membangun aplikasi web, mobile, dan desktop bersama KYACODETECH di Gorontalo.">
+  <meta property="og:image" content="https://laminhdatau.github.io/assets/profile.png">
+  <meta property="og:image:alt" content="Lamin H. Datau">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/custom.css">
+  <script src="js/scripts.js" defer></script>
 </head>
-
 <body id="top">
-  <!-- Subtle Grid Background Pattern -->
-  <div class="bg-grid-pattern"></div>
-
-  <!-- Navigation (Fresh White Glass) -->
-  <nav class="navbar navbar-expand-lg navbar-obsidian fixed-top" id="mainNavbar">
-    <div class="container px-4 px-lg-5">
-      <a class="brand-wrapper" href="#top">
-        <img src="assets/profile.png" alt="Avatar" class="brand-avatar-mini" />
-        <span class="brand-text">Dev.Minjeey</span>
-        <span class="brand-tag">KYACODETECH</span>
+  <a class="skip" href="#main">Lewati navigasi</a>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="#top" aria-label="Dev.Minjeey, kembali ke atas">
+        <img src="assets/mark.svg" width="38" height="34" alt="">Dev.Minjeey
       </a>
-
-      <button class="navbar-toggler border-0 shadow-none text-dark" type="button" data-bs-toggle="collapse"
-        data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
-        aria-label="Toggle navigation">
-        <i class="bi bi-grid-fill fs-3 text-primary"></i>
+      <button class="icon-button" id="menu-toggle" aria-expanded="false" aria-controls="navigation" aria-label="Menu navigasi" hidden>
+        <img class="icon" src="assets/icons/menu.svg" alt="">
       </button>
-
-      <div class="collapse navbar-collapse" id="navbarSupportedContent">
-        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center gap-1">
-          <li class="nav-item">
-            <a class="nav-link active" href="#home">Eksplorasi</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="#about">Personal</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="#kyacodetech">KYACODETECH</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="#skills">Teknologi</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="#experience">Perjalanan</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="#projects">Karya</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="#contact">Kontak</a>
-          </li>
-          <li class="nav-item ms-lg-3 mt-3 mt-lg-0">
-            <a class="btn btn-personal-cta d-inline-flex align-items-center gap-2" href="#contact">
-              <i class="bi bi-whatsapp"></i>
-              <span>Hubungi Saya</span>
-            </a>
-          </li>
-        </ul>
-      </div>
+      <nav id="navigation" aria-label="Utama">
+        <a href="#home" aria-current="location">Beranda</a>
+        <a href="#projects">Karya</a>
+        <a href="#about">Tentang</a>
+        <a href="#experience">Pengalaman</a>
+        <a href="#kyacodetech">Layanan</a>
+      </nav>
+      <a class="button dark contact-button" href="#contact">Hubungi saya <img class="icon" src="assets/icons/arrow-up-right.svg" alt=""></a>
     </div>
-  </nav>
+  </header>
 
-  <!-- Main Content -->
-  <main>
-    <!-- Hero Section with Bento Grid Personality -->
-    <header class="hero-obsidian" id="home">
-      <div class="container px-4 px-lg-5">
-        <div class="row g-4 align-items-stretch">
-
-          <!-- Bento Box 1: Core Personal Statement -->
-          <div class="col-lg-7">
-            <div class="bento-card d-flex flex-column justify-content-between h-100 reveal">
-              <div>
-                <div class="hero-status-pill">
-                  <span class="status-pulse"></span>
-                  <span>Building Software &bull; Tinkering Hardware</span>
-                </div>
-
-                <h1 class="hero-headline">
-                  Dari Baris Kode <br />
-                  Hingga <span class="text-gradient">Sirkuit Fisik.</span>
-                </h1>
-
-                <p class="hero-lead">
-                  Saya <strong>Lamin H. Datau</strong> (dikenal sebagai <em>Dev.Minjeey</em>) &mdash; seorang
-                  <strong>Junior Fullstack Developer</strong> sekaligus <strong>Founder KYACODETECH</strong> yang
-                  menyediakan <strong>jasa pembuatan/pengembangan aplikasi digital</strong> (Web, Mobile, Desktop POS)
-                  dan <strong>layanan servis teknologi perangkat keras</strong>.
-                </p>
-              </div>
-
-              <div>
-                <!-- Action Buttons -->
-                <div class="d-flex flex-wrap gap-3 mb-4 hero-actions-wrapper">
-                  <a class="btn-personal-cta d-inline-flex align-items-center gap-2 px-4 py-3" href="#projects">
-                    <span>Jelajahi Proyek Nyata</span>
-                    <i class="bi bi-arrow-right"></i>
-                  </a>
-                  <a class="btn btn-outline-dark rounded-pill px-4 py-3 fw-bold d-inline-flex align-items-center gap-2"
-                    href="https://wa.me/6282271305463" target="_blank" rel="noopener noreferrer">
-                    <i class="bi bi-whatsapp text-success"></i>
-                    <span>0822-7130-5463</span>
-                  </a>
-                  <button class="btn btn-outline-secondary rounded-pill px-3 py-3 fw-semibold" id="copyEmailBtn"
-                    title="Salin Email">
-                    <i class="bi bi-clipboard me-1 text-primary"></i> Salin Email
-                  </button>
-                </div>
-
-                <!-- Personal Duality Tags -->
-                <div class="d-flex flex-wrap gap-2 pt-3 border-top">
-                  <span class="text-muted small fw-semibold me-2 align-self-center">Fokus Spesialis:</span>
-                  <span class="tech-pill text-cyan"><i class="bi bi-phone-fill me-1"></i>Flutter &amp; SQFlite</span>
-                  <span class="tech-pill text-emerald"><i class="bi bi-lightning-charge-fill me-1"></i>Next.js &amp;
-                    Supabase</span>
-                  <span class="tech-pill text-purple"><i class="bi bi-layers-fill me-1"></i>Laravel, Node &amp;
-                    TS</span>
-                  <span class="tech-pill text-danger"><i class="bi bi-code-square me-1"></i>KYACODETECH App &amp;
-                    Service</span>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Bento Box 2: Visual Cockpit & Live Terminal -->
-          <div class="col-lg-5">
-            <div class="row g-4 h-100">
-              <!-- Profile Avatar Card -->
-              <div class="col-12">
-                <div class="bento-card reveal reveal-delay-1 text-center py-4">
-                  <div class="d-flex flex-column flex-sm-row align-items-center justify-content-center gap-4">
-                    <img src="assets/profile.png" alt="Lamin H. Datau" class="avatar-bento-img" />
-                    <div class="text-start">
-                      <div class="text-muted small text-uppercase tracking-wider">Identitas</div>
-                      <h3 class="fw-bold fs-4 text-dark mb-1">Lamin H. Datau</h3>
-                      <div class="text-primary small fw-semibold mb-2">@laminhdatau &bull; Gorontalo, Indonesia</div>
-                      <p class="text-secondary small mb-3">
-                        Fullstack Software Builder &bull; Founder KYACODETECH (Jasa Pembuatan Aplikasi &amp; Servis
-                        Elektronik).
-                      </p>
-                      <div class="d-flex gap-2">
-                        <a href="https://github.com/laminhdatau" target="_blank" rel="noopener noreferrer"
-                          class="btn btn-sm btn-light border rounded-circle p-2 shadow-sm" title="GitHub">
-                          <i class="bi bi-github fs-5 text-dark"></i>
-                        </a>
-                        <a href="https://wa.me/6282271305463" target="_blank" rel="noopener noreferrer"
-                          class="btn btn-sm btn-light border rounded-circle p-2 shadow-sm" title="WhatsApp">
-                          <i class="bi bi-whatsapp fs-5 text-success"></i>
-                        </a>
-                        <a href="mailto:laminhdataulamin2@gmail.com"
-                          class="btn btn-sm btn-light border rounded-circle p-2 shadow-sm" title="Email">
-                          <i class="bi bi-envelope fs-5 text-primary"></i>
-                        </a>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              <!-- Interactive Terminal Snippet -->
-              <div class="col-12">
-                <div class="terminal-window reveal reveal-delay-2">
-                  <div class="terminal-header">
-                    <span class="dot-red"></span>
-                    <span class="dot-yellow"></span>
-                    <span class="dot-green"></span>
-                    <span class="text-secondary small ms-2">minjeey@kyacodetech:~</span>
-                  </div>
-                  <div>
-                    <span class="text-emerald">$</span> <span class="text-light">cat profile.json</span><br />
-                    <span class="text-secondary">{</span><br />
-                    &nbsp;&nbsp;<span class="text-cyan">"name"</span>: <span class="text-warning">"Lamin H.
-                      Datau"</span>,<br />
-                    &nbsp;&nbsp;<span class="text-cyan">"role"</span>: <span class="text-warning">"Junior Fullstack
-                      &amp; Flutter Dev"</span>,<br />
-                    &nbsp;&nbsp;<span class="text-cyan">"venture"</span>: <span
-                      class="text-warning">"KYACODETECH"</span>,<br />
-                    &nbsp;&nbsp;<span class="text-cyan">"services"</span>: [<span class="text-emerald">"Aplikasi
-                      Web/Mobile/Desktop"</span>, <span class="text-emerald">"Servis Elektronik"</span>],<br />
-                    &nbsp;&nbsp;<span class="text-cyan">"mobile_desktop"</span>: [<span
-                      class="text-emerald">"Flutter"</span>, <span class="text-emerald">"SQFlite"</span>],<br />
-                    &nbsp;&nbsp;<span class="text-cyan">"web_fullstack"</span>: [<span
-                      class="text-emerald">"Next.js"</span>, <span class="text-emerald">"Tailwind CSS"</span>, <span
-                      class="text-emerald">"Supabase"</span>, <span class="text-emerald">"Laravel"</span>, <span
-                      class="text-emerald">"CI4"</span>],<br />
-                    &nbsp;&nbsp;<span class="text-cyan">"backend_ts"</span>: [<span
-                      class="text-emerald">"Node.js"</span>, <span class="text-emerald">"TypeScript"</span>, <span
-                      class="text-emerald">"MySQL"</span>]<br />
-                    <span class="text-secondary">}</span>
-                  </div>
-                </div>
-              </div>
-
-            </div>
-          </div>
-
+  <main id="main">
+    <section id="home" class="wrap hero" aria-labelledby="name">
+      <div class="intro">
+        <div class="availability">
+          <span class="status">Terbuka untuk kolaborasi</span>
+          <span class="place"><img src="assets/icons/map-pin.svg" class="icon" alt=""> Gorontalo, ID</span>
         </div>
-      </div>
-    </header>
-
-    <!-- Personal Identity & Philosophy Section -->
-    <section class="py-5" id="about">
-      <div class="container px-4 px-lg-5">
-        <div class="text-center reveal mb-5">
-          <span class="section-header-tag">Personal DNA</span>
-          <h2 class="section-title">Mengapa Pendekatan Saya Berbeda?</h2>
-          <p class="section-desc">
-            Banyak programmer hanya mengerti kode di layar. Saya memahami perangkat lunak sekaligus bagaimana sirkuit,
-            tegangan listrik, dan hardware memproses setiap instruksi.
-          </p>
-        </div>
-
-        <div class="row g-4">
-          <!-- Persona 1: Fullstack Engineer -->
-          <div class="col-md-6 col-lg-4 reveal">
-            <div class="bento-card">
-              <div class="feature text-primary fs-2 mb-3">
-                <i class="bi bi-terminal-split"></i>
-              </div>
-              <h3 class="fw-bold fs-4 text-dark mb-2">Fullstack Engineer</h3>
-              <p class="text-secondary" style="line-height: 1.7;">
-                Berpengalaman dalam merancang UI responsif &amp; modern dengan <strong>Next.js &amp; Tailwind
-                  CSS</strong>, backend tangguh dengan <strong>Laravel</strong> &amp; <strong>Node.js</strong>, serta
-                sinkronisasi data realtime menggunakan <strong>Supabase &amp; PostgreSQL</strong>.
-              </p>
-              <div class="mt-3">
-                <span class="badge bg-light text-dark border me-1 mb-1">Next.js</span>
-                <span class="badge bg-light text-dark border me-1 mb-1">Tailwind CSS</span>
-                <span class="badge bg-light text-dark border me-1 mb-1">Supabase</span>
-                <span class="badge bg-light text-dark border me-1 mb-1">Laravel</span>
-                <span class="badge bg-light text-dark border me-1 mb-1">Node.js</span>
-              </div>
-            </div>
-          </div>
-
-          <!-- Persona 2: Hardware & Electronics Surgeon -->
-          <div class="col-md-6 col-lg-4 reveal reveal-delay-1">
-            <div class="bento-card">
-              <div class="feature text-emerald fs-2 mb-3">
-                <i class="bi bi-motherboard"></i>
-              </div>
-              <h3 class="fw-bold fs-4 text-dark mb-2">Hardware Surgeon</h3>
-              <p class="text-secondary" style="line-height: 1.7;">
-                Melalui laboratorium <strong>KYACODETECH</strong> milik saya sendiri, saya menangani reparasi komponen
-                mikroskopik smartphone, troubleshooting motherboard komputer/laptop, modul audio speaker, hingga sistem
-                pendingin kulkas.
-              </p>
-              <div class="mt-3">
-                <span class="badge bg-light text-dark border me-1 mb-1">Smartphone</span>
-                <span class="badge bg-light text-dark border me-1 mb-1">Komputer/PC</span>
-                <span class="badge bg-light text-dark border me-1 mb-1">Audio Speaker</span>
-                <span class="badge bg-light text-dark border me-1 mb-1">Kulkas</span>
-              </div>
-            </div>
-          </div>
-
-          <!-- Persona 3: DevOps & Otomasi CSAI -->
-          <div class="col-md-6 col-lg-4 reveal reveal-delay-2">
-            <div class="bento-card">
-              <div class="feature text-purple fs-2 mb-3">
-                <i class="bi bi-robot"></i>
-              </div>
-              <h3 class="fw-bold fs-4 text-dark mb-2">DevOps &amp; Automation</h3>
-              <p class="text-secondary" style="line-height: 1.7;">
-                Tidak hanya membangun, tapi juga mengorkestrasi *self-deployment* mandiri ke server produksi, integrasi
-                cache ultra-cepat <strong>Redis</strong>, serta perancangan bot otomasi cerdas <strong>WhatsApp
-                  CSAI</strong>.
-              </p>
-              <div class="mt-3">
-                <span class="badge bg-light text-dark border me-1 mb-1">WhatsApp CSAI</span>
-                <span class="badge bg-light text-dark border me-1 mb-1">Self-Deployment</span>
-                <span class="badge bg-light text-dark border me-1 mb-1">Redis</span>
-                <span class="badge bg-light text-dark border me-1 mb-1">Electron</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- KYACODETECH Showcase Section -->
-    <section class="py-5" id="kyacodetech">
-      <div class="container px-4 px-lg-5">
-        <div class="kyacode-highlight-card bento-card p-4 p-md-5 reveal">
-          <div class="row g-4 align-items-center mb-4">
-            <div class="col-lg-7">
-              <span class="section-header-tag"
-                style="background: rgba(6, 182, 212, 0.12); border-color: rgba(6, 182, 212, 0.35); color: #0284c7;">
-                Venture &amp; Studio Teknologi Mandiri
-              </span>
-              <h2 class="display-5 fw-bolder text-dark mb-2">
-                KYACODETECH
-              </h2>
-              <h4 class="text-cyan fw-bold fs-5 mb-3">
-                Studio Pengembangan Aplikasi &amp; Rekayasa Servis Elektronik
-              </h4>
-              <p class="text-secondary mb-3" style="line-height: 1.8;">
-                <strong>KYACODETECH</strong> adalah inisiatif independen yang saya dirikan untuk menjawab dua kebutuhan
-                teknologi sekaligus: <strong>Jasa Pembuatan &amp; Pengembangan Aplikasi Digital</strong> (Web modern,
-                Mobile Flutter, Desktop POS kasir barang/jasa, automasi bisnis) yang responsif dan siap pakai; serta
-                <strong>Layanan Servis Elektronik Presisi</strong> untuk memperbaiki berbagai perangkat keras dan
-                sirkuit elektronik.
-              </p>
-              <div class="d-flex flex-wrap gap-2 kyacode-actions-wrapper">
-                <a href="https://wa.me/6282271305463?text=Halo%20Lamin%20(KYACODETECH),%20saya%20ingin%20konsultasi%20pembuatan%20aplikasi."
-                  target="_blank" rel="noopener noreferrer"
-                  class="btn btn-personal-cta d-inline-flex align-items-center gap-2">
-                  <i class="bi bi-code-slash"></i>
-                  <span>Order / Konsultasi Aplikasi</span>
-                </a>
-                <a href="https://wa.me/6282271305463?text=Halo%20Lamin%20(KYACODETECH),%20saya%20ingin%20konsultasi%20servis%20elektronik."
-                  target="_blank" rel="noopener noreferrer"
-                  class="btn btn-outline-dark rounded-pill px-3 py-2 fw-semibold d-inline-flex align-items-center gap-2">
-                  <i class="bi bi-tools text-primary"></i>
-                  <span>Konsultasi Servis Elektronik</span>
-                </a>
-              </div>
-            </div>
-
-            <div class="col-lg-5 text-center">
-              <div class="p-2 rounded-4 bg-white border shadow-sm">
-                <img src="assets/kyacodetech-logo.svg" alt="KYACODETECH Software House &amp; Electronics Lab"
-                  class="img-fluid rounded-3" loading="lazy" />
-              </div>
-            </div>
-          </div>
-
-          <!-- Two Distinct Pillars Grid -->
-          <div class="row g-3 pt-3 border-top">
-            <!-- Pillar 1: Digital Development -->
-            <div class="col-md-6">
-              <div class="pillar-card pillar-card-software">
-                <div class="d-flex align-items-center gap-2 mb-2">
-                  <div class="feature-icon-sm bg-primary-subtle text-primary rounded-circle p-2">
-                    <i class="bi bi-laptop-fill fs-5"></i>
-                  </div>
-                  <div>
-                    <h5 class="fw-bold text-dark mb-0 fs-6">Jasa Pembuatan &amp; Pengembangan Aplikasi</h5>
-                    <span class="text-primary small fw-semibold">Digital Solutions &amp; Software House</span>
-                  </div>
-                </div>
-                <p class="text-secondary small mb-3">
-                  Pengembangan sistem custom siap rilis untuk bisnis, UMKM, instansi, maupun startup dengan arsitektur
-                  modern:
-                </p>
-                <div class="d-flex flex-wrap gap-1">
-                  <span class="badge bg-light text-dark border"><i class="bi bi-globe me-1 text-primary"></i>Web Apps
-                    (Next.js/Laravel)</span>
-                  <span class="badge bg-light text-dark border"><i class="bi bi-phone me-1 text-success"></i>Mobile Apps
-                    (Flutter Cross-Platform)</span>
-                  <span class="badge bg-light text-dark border"><i class="bi bi-display me-1 text-info"></i>Desktop POS
-                    / Kasir Toko</span>
-                  <span class="badge bg-light text-dark border"><i class="bi bi-whatsapp me-1 text-success"></i>WhatsApp
-                    Gateway &amp; CSAI Bot</span>
-                  <span class="badge bg-light text-dark border"><i class="bi bi-database me-1 text-warning"></i>Database
-                    &amp; Cloud (Supabase/MySQL)</span>
-                </div>
-              </div>
-            </div>
-
-            <!-- Pillar 2: Hardware & Electronics Service -->
-            <div class="col-md-6">
-              <div class="pillar-card pillar-card-hardware">
-                <div class="d-flex align-items-center gap-2 mb-2">
-                  <div class="feature-icon-sm bg-success-subtle text-success rounded-circle p-2">
-                    <i class="bi bi-cpu-fill fs-5"></i>
-                  </div>
-                  <div>
-                    <h5 class="fw-bold text-dark mb-0 fs-6">Servis &amp; Rekondisi Elektronik</h5>
-                    <span class="text-success small fw-semibold">Hardware Engineering &amp; Troubleshooting</span>
-                  </div>
-                </div>
-                <p class="text-secondary small mb-3">
-                  Solusi perbaikan perangkat keras dengan diagnosa presisi, penggantian modul sirkuit, hingga rekondisi
-                  mesin:
-                </p>
-                <div class="d-flex flex-wrap gap-1">
-                  <span class="badge bg-light text-dark border"><i class="bi bi-phone text-cyan"></i>Smartphone (Android
-                    &amp; iPhone)</span>
-                  <span class="badge bg-light text-dark border"><i class="bi bi-pc-display text-emerald"></i>Komputer,
-                    PC &amp; Laptop</span>
-                  <span class="badge bg-light text-dark border"><i class="bi bi-speaker text-purple"></i>Sound System
-                    &amp; Audio Speaker</span>
-                  <span class="badge bg-light text-dark border"><i class="bi bi-snow text-info"></i>Kulkas &amp; Mesin
-                    Pendingin</span>
-                  <span class="badge bg-light text-dark border"><i class="bi bi-tools text-warning"></i>Komponen
-                    Elektronik Lainnya</span>
-                </div>
-              </div>
-            </div>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- Skills / Tech Arsenal Section -->
-    <section class="py-5" id="skills">
-      <div class="container px-4 px-lg-5">
-        <div class="text-center reveal mb-5">
-          <span class="section-header-tag">Tech Stack</span>
-          <h2 class="section-title">Senjata &amp; Instrumen Kerja</h2>
-          <p class="section-desc">
-            Alat-alat yang saya gunakan sehari-hari untuk mengubah ide menjadi produk digital yang tangguh dan teruji.
-          </p>
-        </div>
-
-        <div class="row g-4">
-          <!-- Col 1: Mobile & Frontend Flutter/Next.js -->
-          <div class="col-md-6 col-lg-3 reveal">
-            <div class="bento-card">
-              <div class="d-flex align-items-center gap-3 mb-3">
-                <div class="feature fs-3 text-cyan">
-                  <i class="bi bi-phone"></i>
-                </div>
-                <div>
-                  <h4 class="fw-bold fs-5 text-dark mb-0">Mobile &amp; Frontend</h4>
-                  <span class="text-muted small">Cross-Platform UI</span>
-                </div>
-              </div>
-              <div class="d-flex flex-wrap">
-                <span class="tech-pill text-cyan"><i class="bi bi-phone-fill"></i> Flutter Mobile</span>
-                <span class="tech-pill text-cyan"><i class="bi bi-display"></i> Flutter Desktop</span>
-                <span class="tech-pill text-dark"><i class="bi bi-lightning-charge-fill text-warning"></i>
-                  Next.js</span>
-                <span class="tech-pill text-info"><i class="bi bi-wind"></i> Tailwind CSS</span>
-                <span class="tech-pill text-primary"><i class="bi bi-filetype-tsx"></i> TypeScript</span>
-                <span class="tech-pill text-warning"><i class="bi bi-filetype-js"></i> JavaScript</span>
-                <span class="tech-pill text-purple"><i class="bi bi-bootstrap"></i> Bootstrap 5</span>
-              </div>
-            </div>
-          </div>
-
-          <!-- Col 2: Backend Core & Frameworks -->
-          <div class="col-md-6 col-lg-3 reveal reveal-delay-1">
-            <div class="bento-card">
-              <div class="d-flex align-items-center gap-3 mb-3">
-                <div class="feature fs-3 text-primary">
-                  <i class="bi bi-server"></i>
-                </div>
-                <div>
-                  <h4 class="fw-bold fs-5 text-dark mb-0">Backend &amp; API</h4>
-                  <span class="text-muted small">Server Architecture</span>
-                </div>
-              </div>
-              <div class="d-flex flex-wrap">
-                <span class="tech-pill text-danger"><i class="bi bi-layers-fill"></i> Laravel</span>
-                <span class="tech-pill text-success"><i class="bi bi-hdd-network"></i> Node.js</span>
-                <span class="tech-pill text-danger"><i class="bi bi-fire"></i> CI4 (CodeIgniter)</span>
-                <span class="tech-pill text-primary"><i class="bi bi-filetype-tsx"></i> TypeScript API</span>
-                <span class="tech-pill text-primary"><i class="bi bi-filetype-php"></i> PHP</span>
-                <span class="tech-pill text-danger"><i class="bi bi-box-seam"></i> Redis Queue</span>
-              </div>
-            </div>
-          </div>
-
-          <!-- Col 3: Databases & Local Storage -->
-          <div class="col-md-6 col-lg-3 reveal reveal-delay-2">
-            <div class="bento-card">
-              <div class="d-flex align-items-center gap-3 mb-3">
-                <div class="feature fs-3 text-emerald">
-                  <i class="bi bi-database"></i>
-                </div>
-                <div>
-                  <h4 class="fw-bold fs-5 text-dark mb-0">Database &amp; BaaS</h4>
-                  <span class="text-muted small">Cloud &amp; Offline-First</span>
-                </div>
-              </div>
-              <div class="d-flex flex-wrap">
-                <span class="tech-pill text-emerald"><i class="bi bi-database-fill-gear"></i> Supabase</span>
-                <span class="tech-pill text-warning"><i class="bi bi-phone"></i> SQFlite (Local)</span>
-                <span class="tech-pill text-info"><i class="bi bi-database"></i> MySQL</span>
-                <span class="tech-pill text-primary"><i class="bi bi-database"></i> PostgreSQL</span>
-                <span class="tech-pill text-cyan"><i class="bi bi-arrow-repeat"></i> Realtime Sync</span>
-                <span class="tech-pill text-secondary"><i class="bi bi-speedometer"></i> Query Opt</span>
-              </div>
-            </div>
-          </div>
-
-          <!-- Col 4: Hardware Lab & Automation -->
-          <div class="col-md-6 col-lg-3 reveal reveal-delay-3">
-            <div class="bento-card">
-              <div class="d-flex align-items-center gap-3 mb-3">
-                <div class="feature fs-3 text-warning">
-                  <i class="bi bi-cpu"></i>
-                </div>
-                <div>
-                  <h4 class="fw-bold fs-5 text-dark mb-0">Hardware &amp; Otomasi</h4>
-                  <span class="text-muted small">KYACODETECH Lab</span>
-                </div>
-              </div>
-              <div class="d-flex flex-wrap">
-                <span class="tech-pill text-success"><i class="bi bi-whatsapp"></i> WhatsApp Gateway</span>
-                <span class="tech-pill text-cyan"><i class="bi bi-headset"></i> CSAI Engine</span>
-                <span class="tech-pill text-warning"><i class="bi bi-phone"></i> Service HP</span>
-                <span class="tech-pill text-primary"><i class="bi bi-laptop"></i> PC &amp; Laptop</span>
-                <span class="tech-pill text-purple"><i class="bi bi-speaker"></i> Audio Speaker</span>
-                <span class="tech-pill text-info"><i class="bi bi-snow"></i> Kulkas / Pendingin</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Professional Timeline (Authentic Career Path) -->
-    <section class="py-5" id="experience">
-      <div class="container px-4 px-lg-5">
-        <div class="text-center reveal mb-5">
-          <span class="section-header-tag">Track Record</span>
-          <h2 class="section-title">Perjalanan Profesional</h2>
-          <p class="section-desc">
-            Rekam jejak pengalaman nyata dalam rekayasa perangkat lunak perusahaan dan operasional teknis mandiri.
-          </p>
-        </div>
-
-        <div class="timeline-obsidian">
-          <!-- Step 1: KYACODETECH -->
-          <div class="timeline-step reveal">
-            <div class="timeline-marker" style="border-color: #0284c7;"></div>
-            <div class="timeline-box">
-              <div class="d-flex flex-wrap justify-content-between align-items-center mb-2">
-                <span class="badge rounded-pill px-3 py-2" style="background: rgba(2, 132, 199, 0.12); color: #0284c7;">
-                  Sekarang
-                </span>
-                <span class="badge bg-success-subtle text-success border border-success-subtle px-2 py-1 small">Aktif
-                  &bull; Venture Mandiri</span>
-              </div>
-              <h3 class="fw-bold fs-4 text-dark mb-1">Founder &amp; Lead Tech Specialist</h3>
-              <div class="text-primary fw-semibold mb-3">
-                <i class="bi bi-code-square me-1 text-cyan"></i>
-                <strong>KYACODETECH</strong> &bull; Jasa Pembuatan Aplikasi &amp; Servis Elektronik
-              </div>
-              <p class="text-secondary mb-3" style="line-height: 1.7;">
-                Mendirikan dan mengelola KYACODETECH sebagai studio teknologi mandiri dengan dua fokus utama:
-                <strong>(1) Jasa Pembuatan &amp; Pengembangan Aplikasi</strong> (Web modern, Mobile Flutter, Desktop POS
-                kasir barang/jasa, automasi WhatsApp CSAI); serta
-                <strong>(2) Layanan Servis &amp; Rekondisi Hardware</strong> (smartphone, PC/laptop, sound &amp; speaker
-                audio, hingga mesin pendingin kulkas dan modul sirkuit).
-              </p>
-              <div class="d-flex flex-wrap gap-1">
-                <span class="badge bg-light text-dark border">App Development</span>
-                <span class="badge bg-light text-dark border">Web &amp; Mobile (Flutter)</span>
-                <span class="badge bg-light text-dark border">Desktop POS</span>
-                <span class="badge bg-light text-dark border">WhatsApp CSAI</span>
-                <span class="badge bg-light text-dark border">Smartphone Repair</span>
-                <span class="badge bg-light text-dark border">PC &amp; Laptop</span>
-                <span class="badge bg-light text-dark border">Audio &amp; Kulkas</span>
-              </div>
-            </div>
-          </div>
-
-          <!-- Step 2: PT. KLIKDATA INDONESIA -->
-          <div class="timeline-step reveal reveal-delay-1">
-            <div class="timeline-marker" style="border-color: #7c3aed;"></div>
-            <div class="timeline-box">
-              <div class="d-flex flex-wrap justify-content-between align-items-center mb-2">
-                <span class="badge rounded-pill px-3 py-2"
-                  style="background: rgba(124, 58, 237, 0.12); color: #7c3aed;">
-                  September 2024 &mdash; Juni 2026
-                </span>
-                <span class="badge bg-light text-secondary border px-2 py-1 small">21 Bulan</span>
-              </div>
-              <h3 class="fw-bold fs-4 text-dark mb-1">Programmer (Aplikasi Klinik)</h3>
-              <div class="text-purple fw-semibold mb-3">
-                <i class="bi bi-building me-1"></i>
-                <strong>PT. KLIKDATA INDONESIA</strong>
-              </div>
-              <p class="text-secondary mb-3" style="line-height: 1.7;">
-                Melakukan pengembangan aplikasi sistem informasi manajemen klinik secara komprehensif mulai dari modul
-                pendaftaran, antrian poli, rekam medis elektronik (EMR), apotek farmasi, hingga pembayaran kasir.
-                Memanfaatkan arsitektur <strong>Next.js &amp; Tailwind CSS</strong> untuk antarmuka berkecepatan tinggi
-                serta <strong>Supabase &amp; PostgreSQL</strong> untuk sinkronisasi data relasional secara realtime dan
-                aman.
-              </p>
-              <div class="d-flex flex-wrap gap-1">
-                <span class="badge bg-light text-dark border">Next.js</span>
-                <span class="badge bg-light text-dark border">Tailwind CSS</span>
-                <span class="badge bg-light text-dark border">Supabase</span>
-                <span class="badge bg-light text-dark border">PostgreSQL</span>
-                <span class="badge bg-light text-dark border">Healthcare System</span>
-                <span class="badge bg-light text-dark border">Realtime DB</span>
-              </div>
-            </div>
-          </div>
-
-          <!-- Step 3: PT. KLIKDIGITAL TEKNOLOGI -->
-          <div class="timeline-step reveal reveal-delay-2">
-            <div class="timeline-marker" style="border-color: #4f46e5;"></div>
-            <div class="timeline-box">
-              <div class="d-flex flex-wrap justify-content-between align-items-center mb-2">
-                <span class="badge rounded-pill px-3 py-2" style="background: rgba(79, 70, 229, 0.12); color: #4f46e5;">
-                  November 2023 &mdash; September 2024
-                </span>
-                <span class="badge bg-light text-secondary border px-2 py-1 small">11 Bulan</span>
-              </div>
-              <h3 class="fw-bold fs-4 text-dark mb-1">Programmer &amp; DevOps</h3>
-              <div class="text-primary fw-semibold mb-3">
-                <i class="bi bi-terminal-fill me-1 text-cyan"></i>
-                <strong>PT. KLIKDIGITAL TEKNOLOGI</strong> &bull; Gorontalo, Indonesia
-              </div>
-              <p class="text-secondary mb-3" style="line-height: 1.7;">
-                Bertanggung jawab mengembangkan dan menstabilkan sistem aplikasi agar performa tetap prima dan bebas
-                kendala. Bertindak sebagai <strong>DevOps</strong> dengan melakukan *self-deployment* mandiri aplikasi
-                ke server produksi. Mengembangkan dan mengintegrasikan bot layanan pelanggan <strong>WhatsApp CSAI
-                  (Customer Service AI Automation)</strong>, serta membangun aplikasi desktop &amp; web berbasis
-                <strong>Node.js, Laravel, Redis, Electron, dan MySQL</strong>.
-              </p>
-              <div class="d-flex flex-wrap gap-1">
-                <span class="badge bg-light text-dark border">Node.js</span>
-                <span class="badge bg-light text-dark border">Laravel</span>
-                <span class="badge bg-light text-dark border">Redis</span>
-                <span class="badge bg-light text-dark border">Electron</span>
-                <span class="badge bg-light text-dark border">MySQL</span>
-                <span class="badge bg-light text-dark border">WhatsApp CSAI</span>
-                <span class="badge bg-light text-dark border">Self-Deployment DevOps</span>
-              </div>
-            </div>
-          </div>
-
-          <!-- Step 4: LLDIKTI WILAYAH XVI -->
-          <div class="timeline-step reveal reveal-delay-1">
-            <div class="timeline-marker" style="border-color: #0284c7;"></div>
-            <div class="timeline-box">
-              <div class="d-flex flex-wrap justify-content-between align-items-center mb-2">
-                <span class="badge rounded-pill px-3 py-2" style="background: rgba(2, 132, 199, 0.12); color: #0284c7;">
-                  Program Magang / Internship
-                </span>
-                <span class="badge bg-light text-secondary border px-2 py-1 small">Instansi Pemerintah</span>
-              </div>
-              <h3 class="fw-bold fs-4 text-dark mb-1">Programmer (Aplikasi Persuratan)</h3>
-              <div class="text-primary fw-semibold mb-3">
-                <i class="bi bi-bank2 me-1 text-cyan"></i>
-                <strong>LLDIKTI WILAYAH XVI</strong> &bull; Gorontalo, Sulut &amp; Sulteng
-              </div>
-              <p class="text-secondary mb-3" style="line-height: 1.7;">
-                Menjalani magang sebagai <strong>Programmer</strong> dengan fokus merancang dan membangun sistem informasi persuratan internal LLDIKTI Wilayah XVI serta Perguruan Tinggi Swasta (PTS). Mengembangkan alur disposisi surat masuk, penomoran otomatis surat keluar, tracking status dokumen, dan pengarsipan digital terintegrasi berbasis <strong>CodeIgniter 4 (CI4), Node.js, dan MySQL</strong>.
-              </p>
-              <div class="d-flex flex-wrap gap-1">
-                <span class="badge bg-light text-dark border">CodeIgniter 4</span>
-                <span class="badge bg-light text-dark border">Node.js</span>
-                <span class="badge bg-light text-dark border">MySQL</span>
-                <span class="badge bg-light text-dark border">Persuratan Internal &amp; PTS</span>
-                <span class="badge bg-light text-dark border">Disposisi Digital</span>
-              </div>
-            </div>
-          </div>
-
-          <!-- Step 5: POLITEKNIK GORONTALO -->
-          <div class="timeline-step reveal reveal-delay-2">
-            <div class="timeline-marker" style="border-color: #10b981;"></div>
-            <div class="timeline-box">
-              <div class="d-flex flex-wrap justify-content-between align-items-center mb-2">
-                <span class="badge rounded-pill px-3 py-2" style="background: rgba(16, 185, 129, 0.12); color: #059669;">
-                  Pendidikan Tinggi &bull; Tugas Akhir
-                </span>
-                <span class="badge bg-light text-secondary border px-2 py-1 small">Akademik &amp; Kolaborasi</span>
-              </div>
-              <h3 class="fw-bold fs-4 text-dark mb-1">Politeknik Gorontalo</h3>
-              <div class="text-emerald fw-semibold mb-3">
-                <i class="bi bi-mortarboard-fill me-1"></i>
-                <strong>Tugas Akhir: Modul Kuesioner SIAKAD</strong> &bull; Gorontalo, Indonesia
-              </div>
-              <p class="text-secondary mb-3" style="line-height: 1.7;">
-                Menyelesaikan pendidikan vokasi dengan Tugas Akhir merancang <strong>Modul Kuesioner Evaluasi Akademik &amp; Dosen</strong> yang diintegrasikan langsung ke dalam arsitektur core <strong>SIAKAD (Sistem Informasi Akademik) Politeknik Gorontalo</strong>. Selain itu, aktif menjadi tumpuan kolaborasi teknis dalam mendukung riset dan proyek rekan mahasiswa: integrasi hardware <strong>Presensi RFID</strong>, <strong>Aplikasi Katalog Tanaman</strong>, serta <strong>Aplikasi Pemesanan Alat Camp Outdoor</strong>.
-              </p>
-              <div class="d-flex flex-wrap gap-1">
-                <span class="badge bg-light text-dark border">Modul Kuesioner SIAKAD</span>
-                <span class="badge bg-light text-dark border">Politeknik Gorontalo</span>
-                <span class="badge bg-light text-dark border">Hardware IoT RFID</span>
-                <span class="badge bg-light text-dark border">Sistem Rental Alat Camp</span>
-                <span class="badge bg-light text-dark border">Aplikasi Katalog Tanaman</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Featured Projects Section (Full Portfolio of 14 Real-World Projects) -->
-    <section class="py-5" id="projects">
-      <div class="container px-4 px-lg-5">
-        <div class="text-center reveal mb-4">
-          <span class="section-header-tag">Koleksi Portofolio</span>
-          <h2 class="section-title">14 Karya Nyata yang Pernah Saya Bangun</h2>
-          <p class="section-desc">
-            Pengalaman industri, magang programmer di LLDIKTI XVI, Tugas Akhir di Politeknik Gorontalo, hingga proyek kolaborasi teknologi IoT &amp; perangkat lunak.
-          </p>
-
-          <!-- Filter Buttons -->
-          <div class="filter-btn-group">
-            <button class="btn-filter active" data-filter="all">Semua Project (14)</button>
-            <button class="btn-filter" data-filter="flutter">Flutter &amp; SQFlite (4)</button>
-            <button class="btn-filter" data-filter="web">Web Fullstack (6)</button>
-            <button class="btn-filter" data-filter="business">Bisnis &amp; Kasir POS (4)</button>
-            <button class="btn-filter" data-filter="automation">Otomasi &amp; IoT (3)</button>
-            <button class="btn-filter" data-filter="academic">Kampus &amp; Instansi (4)</button>
-          </div>
-        </div>
-
-        <!-- Project Cards Grid -->
-        <div class="row g-4" id="projectGrid">
-
-          <!-- 1. APLIKASI KASIR KONTER BARANG & JASA (DESKTOP) -->
-          <div class="col-md-6 col-lg-4 project-item-col reveal" data-category="flutter business">
-            <div class="project-grid-card" style="border-color: rgba(2, 132, 199, 0.35);">
-              <div>
-                <div class="project-icon-box" style="background: rgba(2, 132, 199, 0.12); color: #0284c7;">
-                  <i class="bi bi-display"></i>
-                </div>
-                <span class="badge rounded-pill bg-light border text-primary px-2 py-1 small mb-2">Desktop App &bull;
-                  Offline-First POS</span>
-                <h3 class="fw-bold fs-4 text-dark mb-2">Kasir Konter Barang &amp; Jasa</h3>
-                <p class="text-secondary small mb-3" style="line-height: 1.7;">
-                  Aplikasi kasir Point of Sale (POS) desktop khusus usaha konter penjualan barang dan jasa servis.
-                  Menggunakan database lokal SQFlite yang cepat, independen tanpa internet, pencatatan transaksi servis,
-                  dan cetak nota kasir.
-                </p>
-              </div>
-              <div>
-                <div class="d-flex flex-wrap gap-1 mb-3">
-                  <span class="badge bg-light text-primary border fw-bold">Flutter Desktop</span>
-                  <span class="badge bg-light text-dark border">SQFlite</span>
-                  <span class="badge bg-light text-dark border">Offline-First</span>
-                  <span class="badge bg-light text-dark border">Cetak Struk POS</span>
-                </div>
-                <a href="#contact" class="btn btn-sm btn-outline-primary rounded-pill px-3 py-1 fw-semibold w-100">
-                  <i class="bi bi-chat-text me-1"></i> Tanya Mengenai Proyek
-                </a>
-              </div>
-            </div>
-          </div>
-
-          <!-- 2. KITALAUNDRY -->
-          <div class="col-md-6 col-lg-4 project-item-col reveal reveal-delay-1" data-category="web business">
-            <div class="project-grid-card" style="border-color: rgba(16, 185, 129, 0.35);">
-              <div>
-                <div class="project-icon-box" style="background: rgba(16, 185, 129, 0.12); color: #059669;">
-                  <i class="bi bi-droplet-half"></i>
-                </div>
-                <span class="badge rounded-pill bg-light border text-success px-2 py-1 small mb-2">Web App &bull;
-                  Manajemen Laundry</span>
-                <h3 class="fw-bold fs-4 text-dark mb-2">KITALAUNDRY</h3>
-                <p class="text-secondary small mb-3" style="line-height: 1.7;">
-                  Sistem informasi manajemen operasional usaha laundry kiloan dan satuan. Memantau progres cucian
-                  bertahap (cuci, kering, setrika, siap ambil), cetak nota transaksi kasir, serta rekapitulasi omzet
-                  berbasis web modern.
-                </p>
-              </div>
-              <div>
-                <div class="d-flex flex-wrap gap-1 mb-3">
-                  <span class="badge bg-light text-dark border fw-bold">Next.js</span>
-                  <span class="badge bg-light text-info border fw-bold">Tailwind CSS</span>
-                  <span class="badge bg-light text-dark border">MySQL</span>
-                  <span class="badge bg-light text-dark border">Thermal Receipt</span>
-                  <span class="badge bg-light text-dark border">Responsive Web</span>
-                </div>
-                <a href="#contact" class="btn btn-sm btn-outline-success rounded-pill px-3 py-1 fw-semibold w-100">
-                  <i class="bi bi-chat-text me-1"></i> Tanya Mengenai Proyek
-                </a>
-              </div>
-            </div>
-          </div>
-
-          <!-- 3. PERSURATAN LLDIKTI -->
-          <div class="col-md-6 col-lg-4 project-item-col reveal reveal-delay-2" data-category="gov web academic">
-            <div class="project-grid-card">
-              <div>
-                <div class="project-icon-box" style="background: rgba(79, 70, 229, 0.12); color: #4f46e5;">
-                  <i class="bi bi-envelope-paper-heart-fill"></i>
-                </div>
-                <span class="badge rounded-pill bg-light border text-primary px-2 py-1 small mb-2">Instansi &bull; Surat
-                  Internal &amp; PTS</span>
-                <h3 class="fw-bold fs-4 text-dark mb-2">Persuratan LLDIKTI &amp; PTS</h3>
-                <p class="text-secondary small mb-3" style="line-height: 1.7;">
-                  Sistem persuratan internal LLDIKTI Wilayah XVI dan Perguruan Tinggi Swasta (PTS) yang dirancang dan dibangun saat menjalani magang programmer. Mengelola surat masuk/keluar, alur disposisi pimpinan, tracking status surat, dan arsip digital.
-                </p>
-              </div>
-              <div>
-                <div class="d-flex flex-wrap gap-1 mb-3">
-                  <span class="badge bg-light text-danger border fw-bold">CI4 (CodeIgniter 4)</span>
-                  <span class="badge bg-light text-success border fw-bold">Node.js</span>
-                  <span class="badge bg-light text-dark border">MySQL</span>
-                  <span class="badge bg-light text-primary border">Magang LLDIKTI XVI</span>
-                </div>
-                <a href="#contact" class="btn btn-sm btn-outline-primary rounded-pill px-3 py-1 fw-semibold w-100">
-                  <i class="bi bi-chat-text me-1"></i> Tanya Mengenai Proyek
-                </a>
-              </div>
-            </div>
-          </div>
-
-          <!-- 4. CSAI (1 NOMOR BANYAK CS) -->
-          <div class="col-md-6 col-lg-4 project-item-col reveal" data-category="automation">
-            <div class="project-grid-card" style="border-color: rgba(5, 150, 105, 0.35);">
-              <div>
-                <div class="project-icon-box" style="background: rgba(16, 185, 129, 0.12); color: #059669;">
-                  <i class="bi bi-headset"></i>
-                </div>
-                <span class="badge rounded-pill bg-light border text-success px-2 py-1 small mb-2">AI Customer Service
-                  &bull; Multi-Agent</span>
-                <h3 class="fw-bold fs-4 text-dark mb-2">CSAI (1 Nomor Banyak CS)</h3>
-                <p class="text-secondary small mb-3" style="line-height: 1.7;">
-                  Platform Customer Service cerdas bertenaga AI yang memungkinkan 1 nomor resmi WhatsApp dioperasikan
-                  bersamaan oleh banyak agen CS. Dilengkapi pembagian tiket pesan otomatis, antrian pesan cepat, dan
-                  routing pintar.
-                </p>
-              </div>
-              <div>
-                <div class="d-flex flex-wrap gap-1 mb-3">
-                  <span class="badge bg-light text-danger border fw-bold">Laravel</span>
-                  <span class="badge bg-light text-success border fw-bold">Node.js</span>
-                  <span class="badge bg-light text-primary border fw-bold">TypeScript</span>
-                  <span class="badge bg-light text-dark border">WhatsApp CSAI</span>
-                </div>
-                <a href="#contact" class="btn btn-sm btn-outline-success rounded-pill px-3 py-1 fw-semibold w-100">
-                  <i class="bi bi-chat-text me-1"></i> Tanya Mengenai Proyek
-                </a>
-              </div>
-            </div>
-          </div>
-
-          <!-- 5. WHATSAPP BROADCAST ATAU GATEWAY -->
-          <div class="col-md-6 col-lg-4 project-item-col reveal reveal-delay-1" data-category="automation">
-            <div class="project-grid-card">
-              <div>
-                <div class="project-icon-box" style="background: rgba(37, 211, 102, 0.12); color: #16a34a;">
-                  <i class="bi bi-broadcast"></i>
-                </div>
-                <span class="badge rounded-pill bg-light border text-success px-2 py-1 small mb-2">API Gateway &bull;
-                  Blast Engine</span>
-                <h3 class="fw-bold fs-4 text-dark mb-2">WhatsApp Broadcast &amp; Gateway</h3>
-                <p class="text-secondary small mb-3" style="line-height: 1.7;">
-                  Engine WhatsApp Gateway dan broadcast promosi produk massal ke ribuan kontak pelanggan secara
-                  terjadwal. Menggunakan algoritma jeda dinamis anti-blokir, personalisasi variabel nama otomatis, dan
-                  endpoint REST API.
-                </p>
-              </div>
-              <div>
-                <div class="d-flex flex-wrap gap-1 mb-3">
-                  <span class="badge bg-light text-success border fw-bold">Node.js</span>
-                  <span class="badge bg-light text-primary border fw-bold">TypeScript</span>
-                  <span class="badge bg-light text-dark border">REST API</span>
-                  <span class="badge bg-light text-dark border">Anti-Banned Delay</span>
-                </div>
-                <a href="#contact" class="btn btn-sm btn-outline-primary rounded-pill px-3 py-1 fw-semibold w-100">
-                  <i class="bi bi-chat-text me-1"></i> Tanya Mengenai Proyek
-                </a>
-              </div>
-            </div>
-          </div>
-
-          <!-- 6. KYACAFE (MOBILE POS CAFE RESTO) -->
-          <div class="col-md-6 col-lg-4 project-item-col reveal reveal-delay-2" data-category="flutter business">
-            <div class="project-grid-card" style="border-color: rgba(217, 119, 6, 0.35);">
-              <div>
-                <div class="project-icon-box" style="background: rgba(245, 158, 11, 0.12); color: #d97706;">
-                  <i class="bi bi-cup-hot-fill"></i>
-                </div>
-                <span class="badge rounded-pill bg-light border text-warning px-2 py-1 small mb-2">Mobile POS &bull;
-                  Resto &amp; Cafe</span>
-                <h3 class="fw-bold fs-4 text-dark mb-2">KYACAFE (Mobile Kasir Cafe)</h3>
-                <p class="text-secondary small mb-3" style="line-height: 1.7;">
-                  Aplikasi kasir POS restoran &amp; kafe berbasis mobile. Mengelola nomor meja, pesanan pelanggan, cetak
-                  struk nota printer thermal Bluetooth, dan sinkronisasi pesanan ke backend API secara realtime.
-                </p>
-              </div>
-              <div>
-                <div class="d-flex flex-wrap gap-1 mb-3">
-                  <span class="badge bg-light text-primary border fw-bold">Flutter Mobile</span>
-                  <span class="badge bg-light text-success border fw-bold">Node.js</span>
-                  <span class="badge bg-light text-primary border fw-bold">TypeScript</span>
-                  <span class="badge bg-light text-dark border">Bluetooth Thermal</span>
-                </div>
-                <a href="#contact" class="btn btn-sm btn-outline-warning rounded-pill px-3 py-1 fw-semibold w-100">
-                  <i class="bi bi-chat-text me-1"></i> Tanya Mengenai Proyek
-                </a>
-              </div>
-            </div>
-          </div>
-
-          <!-- 7. KYASAFE (CATATAN KEUANGAN PRIBADI) -->
-          <div class="col-md-6 col-lg-4 project-item-col reveal" data-category="flutter utility">
-            <div class="project-grid-card">
-              <div>
-                <div class="project-icon-box" style="background: rgba(124, 58, 237, 0.12); color: #7c3aed;">
-                  <i class="bi bi-wallet2"></i>
-                </div>
-                <span class="badge rounded-pill bg-light border text-purple px-2 py-1 small mb-2">Mobile App &bull;
-                  Offline-First</span>
-                <h3 class="fw-bold fs-4 text-dark mb-2">KYASAFE (Keuangan Pribadi)</h3>
-                <p class="text-secondary small mb-3" style="line-height: 1.7;">
-                  Aplikasi mobile pencatatan keuangan pribadi offline-first. Melacak arus kas harian, pos pengeluaran,
-                  tabungan, dan visualisasi grafik pergerakan finansial dengan database lokal SQFlite yang cepat dan
-                  privat.
-                </p>
-              </div>
-              <div>
-                <div class="d-flex flex-wrap gap-1 mb-3">
-                  <span class="badge bg-light text-primary border fw-bold">Flutter Mobile</span>
-                  <span class="badge bg-light text-dark border fw-bold">SQFlite</span>
-                  <span class="badge bg-light text-dark border">Offline-First</span>
-                  <span class="badge bg-light text-dark border">Personal Finance</span>
-                </div>
-                <a href="#contact" class="btn btn-sm btn-outline-secondary rounded-pill px-3 py-1 fw-semibold w-100">
-                  <i class="bi bi-chat-text me-1"></i> Tanya Mengenai Proyek
-                </a>
-              </div>
-            </div>
-          </div>
-
-          <!-- 8. KLINIK MANAGEMENT SYSTEM -->
-          <div class="col-md-6 col-lg-4 project-item-col reveal reveal-delay-1" data-category="web health">
-            <div class="project-grid-card" style="border-color: rgba(2, 132, 199, 0.35);">
-              <div>
-                <div class="project-icon-box" style="background: rgba(6, 182, 212, 0.12); color: #0284c7;">
-                  <i class="bi bi-hospital-fill"></i>
-                </div>
-                <span class="badge rounded-pill bg-light border text-info px-2 py-1 small mb-2">Healthcare Web &bull;
-                  Rekam Medis</span>
-                <h3 class="fw-bold fs-4 text-dark mb-2">Klinik Management System</h3>
-                <p class="text-secondary small mb-3" style="line-height: 1.7;">
-                  Sistem informasi manajemen klinik terpadu yang menghubungkan loket pendaftaran, pemanggilan antrian
-                  poli realtime, rekam medis elektronik dokter (EMR), stok apotek farmasi, dan kasir pembayaran.
-                </p>
-              </div>
-              <div>
-                <div class="d-flex flex-wrap gap-1 mb-3">
-                  <span class="badge bg-light text-emerald border fw-bold">Supabase</span>
-                  <span class="badge bg-light text-dark border fw-bold">Next.js</span>
-                  <span class="badge bg-light text-info border fw-bold">Tailwind CSS</span>
-                  <span class="badge bg-light text-primary border">PostgreSQL</span>
-                  <span class="badge bg-light text-dark border">Realtime Sync</span>
-                </div>
-                <a href="#contact" class="btn btn-sm btn-outline-primary rounded-pill px-3 py-1 fw-semibold w-100">
-                  <i class="bi bi-chat-text me-1"></i> Tanya Mengenai Proyek
-                </a>
-              </div>
-            </div>
-          </div>
-
-          <!-- 9. PRESENSI KARYAWAN -->
-          <div class="col-md-6 col-lg-4 project-item-col reveal reveal-delay-2" data-category="gov web">
-            <div class="project-grid-card">
-              <div>
-                <div class="project-icon-box" style="background: rgba(79, 70, 229, 0.12); color: #4f46e5;">
-                  <i class="bi bi-person-badge-fill"></i>
-                </div>
-                <span class="badge rounded-pill bg-light border text-primary px-2 py-1 small mb-2">HR Management &bull;
-                  Kehadiran</span>
-                <h3 class="fw-bold fs-4 text-dark mb-2">Sistem Presensi Karyawan</h3>
-                <p class="text-secondary small mb-3" style="line-height: 1.7;">
-                  Aplikasi absensi digital untuk instansi dan perusahaan. Menghitung jam kerja masuk dan pulang,
-                  validasi radius lokasi (geolocation / QR code), manajemen pengajuan cuti/izin, dan rekapitulasi
-                  laporan presensi.
-                </p>
-              </div>
-              <div>
-                <div class="d-flex flex-wrap gap-1 mb-3">
-                  <span class="badge bg-light text-danger border fw-bold">Laravel</span>
-                  <span class="badge bg-light text-dark border">MySQL</span>
-                  <span class="badge bg-light text-dark border">Geolocation</span>
-                  <span class="badge bg-light text-dark border">Export Excel/PDF</span>
-                </div>
-                <a href="#contact" class="btn btn-sm btn-outline-primary rounded-pill px-3 py-1 fw-semibold w-100">
-                  <i class="bi bi-chat-text me-1"></i> Tanya Mengenai Proyek
-                </a>
-              </div>
-            </div>
-          </div>
-
-          <!-- 10. ARISAN DIGITAL -->
-          <div class="col-md-6 col-lg-4 project-item-col reveal" data-category="flutter utility">
-            <div class="project-grid-card">
-              <div>
-                <div class="project-icon-box" style="background: rgba(236, 72, 153, 0.12); color: #db2777;">
-                  <i class="bi bi-shuffle"></i>
-                </div>
-                <span class="badge rounded-pill bg-light border px-2 py-1 small mb-2" style="color: #db2777;">Mobile App
-                  &bull; Randomizer</span>
-                <h3 class="fw-bold fs-4 text-dark mb-2">Aplikasi Arisan Digital</h3>
-                <p class="text-secondary small mb-3" style="line-height: 1.7;">
-                  Aplikasi mobile pengelola arisan kelompok transparan. Mengatur daftar anggota, histori pembayaran
-                  iuran berkala, status pemenang, serta kocok undian pemenang otomatis yang adil berbasis algoritma acak
-                  offline-first.
-                </p>
-              </div>
-              <div>
-                <div class="d-flex flex-wrap gap-1 mb-3">
-                  <span class="badge bg-light text-primary border fw-bold">Flutter Mobile</span>
-                  <span class="badge bg-light text-dark border fw-bold">SQFlite</span>
-                  <span class="badge bg-light text-dark border">Offline-First</span>
-                  <span class="badge bg-light text-dark border">Fair Random Engine</span>
-                </div>
-                <a href="#contact" class="btn btn-sm btn-outline-secondary rounded-pill px-3 py-1 fw-semibold w-100">
-                  <i class="bi bi-chat-text me-1"></i> Tanya Mengenai Proyek
-                </a>
-              </div>
-            </div>
-          </div>
-
-          <!-- 11. MODUL KUESIONER SIAKAD POLITEKNIK GORONTALO (TUGAS AKHIR) -->
-          <div class="col-md-6 col-lg-4 project-item-col reveal reveal-delay-1" data-category="web academic">
-            <div class="project-grid-card" style="border-color: rgba(16, 185, 129, 0.35);">
-              <div>
-                <div class="project-icon-box" style="background: rgba(16, 185, 129, 0.12); color: #059669;">
-                  <i class="bi bi-mortarboard-fill"></i>
-                </div>
-                <span class="badge rounded-pill bg-light border text-success px-2 py-1 small mb-2">Tugas Akhir &bull; SIAKAD Kampus</span>
-                <h3 class="fw-bold fs-4 text-dark mb-2">Modul Kuesioner SIAKAD</h3>
-                <p class="text-secondary small mb-3" style="line-height: 1.7;">
-                  Proyek Tugas Akhir di Politeknik Gorontalo: Merancang dan membangun modul kuesioner evaluasi akademik dosen &amp; kepuasan mahasiswa yang diintegrasikan langsung ke dalam Sistem Informasi Akademik (SIAKAD) kampus dengan rekapitulasi nilai otomatis.
-                </p>
-              </div>
-              <div>
-                <div class="d-flex flex-wrap gap-1 mb-3">
-                  <span class="badge bg-light text-success border fw-bold">Politeknik Gorontalo</span>
-                  <span class="badge bg-light text-dark border fw-bold">SIAKAD Core</span>
-                  <span class="badge bg-light text-dark border">PHP Framework</span>
-                  <span class="badge bg-light text-dark border">MySQL</span>
-                </div>
-                <a href="#contact" class="btn btn-sm btn-outline-success rounded-pill px-3 py-1 fw-semibold w-100">
-                  <i class="bi bi-chat-text me-1"></i> Tanya Mengenai Proyek
-                </a>
-              </div>
-            </div>
-          </div>
-
-          <!-- 12. SISTEM PRESENSI MAHASISWA RFID (HARDWARE IOT) -->
-          <div class="col-md-6 col-lg-4 project-item-col reveal reveal-delay-2" data-category="automation hardware academic">
-            <div class="project-grid-card" style="border-color: rgba(6, 182, 212, 0.35);">
-              <div>
-                <div class="project-icon-box" style="background: rgba(6, 182, 212, 0.12); color: #0284c7;">
-                  <i class="bi bi-broadcast-pin"></i>
-                </div>
-                <span class="badge rounded-pill bg-light border text-info px-2 py-1 small mb-2">IoT Hardware &bull; RFID Tap</span>
-                <h3 class="fw-bold fs-4 text-dark mb-2">Presensi Mahasiswa RFID</h3>
-                <p class="text-secondary small mb-3" style="line-height: 1.7;">
-                  Proyek kolaborasi integrasi perangkat keras dan lunak: Sistem presensi otomatis berbasis sensor RFID untuk membaca kartu mahasiswa (KTM), mencatat jam kehadiran realtime, dan menyinkronkan data langsung ke server database.
-                </p>
-              </div>
-              <div>
-                <div class="d-flex flex-wrap gap-1 mb-3">
-                  <span class="badge bg-light text-info border fw-bold">RFID Hardware</span>
-                  <span class="badge bg-light text-dark border fw-bold">Microcontroller IoT</span>
-                  <span class="badge bg-light text-dark border">Database Sync</span>
-                  <span class="badge bg-light text-dark border">Realtime Logger</span>
-                </div>
-                <a href="#contact" class="btn btn-sm btn-outline-info rounded-pill px-3 py-1 fw-semibold w-100">
-                  <i class="bi bi-chat-text me-1"></i> Tanya Mengenai Proyek
-                </a>
-              </div>
-            </div>
-          </div>
-
-          <!-- 13. APLIKASI PEMESANAN ALAT CAMP -->
-          <div class="col-md-6 col-lg-4 project-item-col reveal" data-category="business web academic">
-            <div class="project-grid-card" style="border-color: rgba(245, 158, 11, 0.35);">
-              <div>
-                <div class="project-icon-box" style="background: rgba(245, 158, 11, 0.12); color: #d97706;">
-                  <i class="bi bi-compass-fill"></i>
-                </div>
-                <span class="badge rounded-pill bg-light border text-warning px-2 py-1 small mb-2">Rental &bull; Outdoor Gear</span>
-                <h3 class="fw-bold fs-4 text-dark mb-2">Pemesanan Alat Camping</h3>
-                <p class="text-secondary small mb-3" style="line-height: 1.7;">
-                  Aplikasi pemesanan dan rental perlengkapan camping/outdoor gear. Memudahkan pelanggan melihat katalog tenda, nesting, tas carrier, cek ketersediaan tanggal sewa, hitung estimasi biaya durasi sewa, dan manajemen inventaris alat.
-                </p>
-              </div>
-              <div>
-                <div class="d-flex flex-wrap gap-1 mb-3">
-                  <span class="badge bg-light text-warning border fw-bold">Booking System</span>
-                  <span class="badge bg-light text-dark border">Rental Management</span>
-                  <span class="badge bg-light text-dark border">Web App</span>
-                  <span class="badge bg-light text-dark border">MySQL</span>
-                </div>
-                <a href="#contact" class="btn btn-sm btn-outline-warning rounded-pill px-3 py-1 fw-semibold w-100">
-                  <i class="bi bi-chat-text me-1"></i> Tanya Mengenai Proyek
-                </a>
-              </div>
-            </div>
-          </div>
-
-          <!-- 14. APLIKASI KATALOG TANAMAN -->
-          <div class="col-md-6 col-lg-4 project-item-col reveal reveal-delay-1" data-category="web academic">
-            <div class="project-grid-card" style="border-color: rgba(16, 185, 129, 0.35);">
-              <div>
-                <div class="project-icon-box" style="background: rgba(16, 185, 129, 0.12); color: #059669;">
-                  <i class="bi bi-tree-fill"></i>
-                </div>
-                <span class="badge rounded-pill bg-light border text-success px-2 py-1 small mb-2">Edukasi &bull; Ensiklopedia Botani</span>
-                <h3 class="fw-bold fs-4 text-dark mb-2">Aplikasi Informasi Tanaman</h3>
-                <p class="text-secondary small mb-3" style="line-height: 1.7;">
-                  Aplikasi katalog dan informasi budidaya tanaman. Menyajikan direktori tanaman hias dan obat, panduan tata cara penyiraman/perawatan berkala, informasi pencegahan hama, serta pencarian kategori tanaman yang interaktif.
-                </p>
-              </div>
-              <div>
-                <div class="d-flex flex-wrap gap-1 mb-3">
-                  <span class="badge bg-light text-success border fw-bold">Katalog Botani</span>
-                  <span class="badge bg-light text-dark border">Smart Search</span>
-                  <span class="badge bg-light text-dark border">Web / Mobile</span>
-                  <span class="badge bg-light text-dark border">Database Tanaman</span>
-                </div>
-                <a href="#contact" class="btn btn-sm btn-outline-success rounded-pill px-3 py-1 fw-semibold w-100">
-                  <i class="bi bi-chat-text me-1"></i> Tanya Mengenai Proyek
-                </a>
-              </div>
-            </div>
-          </div>
-
-        </div>
-
-        <!-- Bottom Callout Block -->
-        <div class="mt-5 p-4 p-md-5 rounded-4 text-center reveal"
-          style="background: linear-gradient(135deg, rgba(79, 70, 229, 0.06) 0%, rgba(2, 132, 199, 0.08) 100%); border: 1.5px solid rgba(79, 70, 229, 0.2);">
-          <h3 class="display-6 fw-bold text-dark mb-3">Ingin Mengembangkan Aplikasi Flutter, Web, atau Otomasi?</h3>
-          <p class="lead text-secondary mb-4 mx-auto" style="max-width: 680px;">
-            Saya siap membantu Anda merealisasikan aplikasi mobile/desktop Flutter, web Next.js/Laravel, WhatsApp
-            gateway, maupun arsitektur database yang handal.
-          </p>
-          <a class="btn btn-personal-cta btn-lg px-5 py-3 rounded-pill fw-bold" href="#contact">
-            <i class="bi bi-whatsapp me-2"></i> Konsultasi dengan Lamin via WhatsApp
+        <h1 id="name">Lamin H. Datau<span class="accent">.</span></h1>
+        <p class="job">Fullstack Developer</p>
+        <p class="lead">Saya pendiri <a href="#kyacodetech">KYACODETECH</a>. Saya mengembangkan aplikasi web, mobile, dan desktop untuk UMKM, rumah sakit, dan instansi.</p>
+        <div class="actions">
+          <a href="#projects" class="button primary">Lihat karya <img class="icon" src="assets/icons/arrow-down.svg" alt=""></a>
+          <a href="https://github.com/laminhdatau" class="button outline" target="_blank" rel="noopener noreferrer">
+            <img class="icon" src="assets/icons/github.svg" alt=""> GitHub <img class="icon external" src="assets/icons/arrow-up-right.svg" alt="">
           </a>
         </div>
+      </div>
 
+      <!-- The portrait keeps its original file. The two clips frame it against the sun. -->
+      <svg class="portrait" viewBox="0 0 600 530" role="img" aria-label="Potret Lamin H. Datau">
+        <defs>
+          <clipPath id="frame">
+            <circle cx="299" cy="279" r="211"/>
+            <rect x="123" width="226" height="177"/>
+          </clipPath>
+          <clipPath id="silhouette">
+            <path d="M147 408 Q122 393 105 340 Q90 275 146 227 Q159 206 197 195
+              Q210 178 249 172 Q284 141 345 152 Q421 130 470 206 Q514 256 517 360
+              Q547 412 521 453 Q513 471 496 478 L503 550 L518 545 L566 598 L561 610
+              L611 617 Q653 608 697 632 Q749 636 798 682 Q832 709 852 751 L889 849
+              Q904 894 899 930 Q942 1057 913 1220 L888 1537 H210 L266 886 L289 827
+              L263 807 L251 788 L287 737 L336 724 L278 639 Q213 608 169 511
+              Q133 487 152 443 Z"/>
+          </clipPath>
+          <pattern id="dots" width="5.5" height="5.5" patternUnits="userSpaceOnUse">
+            <circle cx="2.75" cy="2.75" r="1" fill="#912100"/>
+          </pattern>
+          <linearGradient id="fade-dots" x2="0.35" y2="1">
+            <stop offset=".23" stop-color="white" stop-opacity="0"/>
+            <stop offset=".95" stop-color="white" stop-opacity=".55"/>
+          </linearGradient>
+          <mask id="dot-mask"><circle cx="299" cy="279" r="211" fill="url(#fade-dots)"/></mask>
+        </defs>
+        <circle cx="299" cy="279" r="211" fill="currentColor"/>
+        <circle cx="299" cy="279" r="211" fill="url(#dots)" mask="url(#dot-mask)"/>
+        <g transform="rotate(-17 298 313)" fill="none" stroke="#191918" stroke-width="1.7">
+          <path d="M18 313a280 83 0 0 1 560 0"/>
+        </g>
+        <g clip-path="url(#frame)">
+          <g transform="translate(85 -41) scale(.436)" clip-path="url(#silhouette)">
+            <image href="assets/profile.png" width="1023" height="1537"/>
+          </g>
+        </g>
+        <g transform="rotate(-17 298 313)" fill="none" stroke="#191918" stroke-width="1.7">
+          <path d="M18 313a280 83 0 0 0 560 0"/>
+          <circle cx="73" cy="362.4" r="6.5" fill="#191918"/>
+        </g>
+        <g fill="#191918">
+          <path d="M90 100Q93 126 117 128Q93 131 90 156Q87 131 63 128Q87 125 90 100Z"/>
+          <path d="M486 396Q489 420 511 422Q489 425 486 448Q483 425 461 422Q483 419 486 396Z"/>
+        </g>
+        <path fill="currentColor" d="M118 81Q120 94 132 96Q120 98 118 111Q116 98 104 96Q116 94 118 81Z"/>
+        <g fill="#191918" transform="translate(426 61) rotate(8)">
+          <text font-family="Caveat, cursive" font-size="44" font-weight="650">Halo!</text>
+          <path d="M25 11c12 30 70 22 60 3-9-15-30 9-28 31M46 33l11 13 12-10" transform="translate(3 0) scale(-1 1) translate(-66 -2)" stroke="#191918" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+        </g>
+      </svg>
+    </section>
+
+    <div class="stack" id="skills">
+      <ul class="wrap" aria-label="Teknologi utama">
+        <li><img src="assets/icons/flutter.svg" alt="">Flutter</li>
+        <li><img src="assets/icons/nextdotjs.svg" alt="">Next.js</li>
+        <li><img src="assets/icons/laravel.svg" alt="">Laravel</li>
+        <li><img src="assets/icons/nodedotjs.svg" alt="">Node.js</li>
+        <li><img src="assets/icons/supabase.svg" alt="">Supabase</li>
+        <li><img src="assets/icons/tailwindcss.svg" alt="">Tailwind CSS</li>
+        <li><img src="assets/icons/postgresql.svg" alt="">PostgreSQL</li>
+      </ul>
+    </div>
+
+    <section class="wrap section" id="projects" aria-labelledby="projects-title">
+      <div class="section-head">
+        <h2 id="projects-title"><span>Karya pilihan</span><span class="accent">.</span></h2>
+        <button type="button" class="text-link" id="all-projects" aria-expanded="false" aria-controls="filters catalog" hidden>
+          <span>Lihat semua karya</span> <img class="icon" src="assets/icons/arrow-right.svg" alt="">
+        </button>
+      </div>
+      <div id="filters" role="group" aria-label="Pilih kategori karya" hidden>
+        <button data-filter="all" aria-pressed="true">Semua</button>
+        <button data-filter="business" aria-pressed="false">Bisnis &amp; POS</button>
+        <button data-filter="health" aria-pressed="false">Kesehatan</button>
+        <button data-filter="academic" aria-pressed="false">Instansi &amp; kampus</button>
+        <button data-filter="web" aria-pressed="false">Web</button>
+        <button data-filter="flutter" aria-pressed="false">Flutter</button>
+        <button data-filter="automation" aria-pressed="false">Otomasi &amp; IoT</button>
+      </div>
+      <p class="sr-only" id="result-count" role="status"></p>
+
+      <article class="featured" id="kyapos3" data-category="business">
+        <div class="feature-info">
+          <div class="eyebrow"><span class="spark" aria-hidden="true">✳</span> Proyek unggulan</div>
+          <h3>KYAPOS3</h3>
+          <p class="subtitle">Aplikasi kasir gratis, siap pakai.</p>
+          <p>Dengan KYAPOS3 (KYAPOSTHREE), pemilik toko bisa mencatat penjualan, memantau stok dan tanggal kedaluwarsa, serta melihat laporan keuangan dalam satu aplikasi desktop.</p>
+          <ul class="tags" aria-label="Teknologi dan lisensi KYAPOS3">
+            <li>Java Swing</li><li>MySQL</li><li>Lisensi MIT</li>
+          </ul>
+          <a class="button dark" target="_blank" rel="noopener noreferrer" href="https://wa.me/6282271305463?text=Halo%20Lamin%2C%20saya%20ingin%20mendapatkan%20KYAPOS3%20gratis%20beserta%20panduan%20pemasangannya.">
+            <img class="icon" src="assets/icons/whatsapp.svg" alt=""> Minta gratis via WhatsApp
+          </a>
+        </div>
+        <div class="showcase">
+          <div class="preview">
+            <a class="preview-link" href="assets/kyapos3-dashboard.png" aria-label="Perbesar tampilan dasbor KYAPOS3">
+              <img class="screen" src="assets/kyapos3-dashboard.png" width="1919" height="1030" alt="Dasbor KYAPOS3 dengan grafik omzet, metode pembayaran, dan peringatan stok">
+            </a>
+            <a class="preview-link" href="assets/kyapos3-kasir.png" aria-label="Perbesar tampilan kasir KYAPOS3">
+              <img class="screen" src="assets/kyapos3-kasir.png" width="1919" height="1010" loading="lazy" alt="Layar kasir KYAPOS3 dengan daftar barang, subtotal, dan pilihan pembayaran">
+            </a>
+          </div>
+          <div class="preview-tools" hidden>
+            <div class="switch" role="group" aria-label="Tampilan aplikasi">
+              <button type="button" aria-pressed="true"><img class="icon" src="assets/icons/panels-top-left.svg" alt=""> Dasbor</button>
+              <button type="button" aria-pressed="false"><img class="icon" src="assets/icons/shopping-cart.svg" alt=""> Kasir</button>
+            </div>
+            <button class="icon-button" id="expand" type="button" aria-label="Perbesar tampilan" title="Perbesar tampilan">
+              <img class="icon" src="assets/icons/expand.svg" alt="">
+            </button>
+          </div>
+        </div>
+      </article>
+      <div id="catalog">
+        <article class="project" data-category="health academic" data-pick>
+          <div class="project-meta">
+            <img class="project-icon" src="assets/icons/hospital.svg" alt="" width="24" height="24">
+            <span>Kontribusi pengembangan</span>
+            <a href="#contact" aria-label="Tanyakan tentang SIMRS Khanza" title="Tanyakan tentang SIMRS Khanza"><img class="icon" src="assets/icons/arrow-up-right.svg" alt=""></a>
+          </div>
+          <h3>SIMRS Khanza</h3>
+          <p class="project-sub">Sistem informasi rumah sakit</p>
+          <p>Saya ikut mengembangkan SIMRS Khanza, sistem yang digunakan untuk mengelola layanan dan administrasi rumah sakit.</p>
+        </article>
+        <article class="project" data-category="academic" data-pick>
+          <div class="project-meta">
+            <img class="project-icon" src="assets/icons/chart-no-axes-combined.svg" alt="" width="24" height="24">
+            <span>Kontribusi pengembangan</span>
+            <a href="#contact" aria-label="Tanyakan tentang E-Kinerja" title="Tanyakan tentang E-Kinerja"><img class="icon" src="assets/icons/arrow-up-right.svg" alt=""></a>
+          </div>
+          <h3>E-Kinerja</h3>
+          <p class="project-sub">Kinerja pegawai</p>
+          <p>Saya ikut mengembangkan E-Kinerja untuk membantu pegawai mencatat kegiatan dan memantau capaian kerja.</p>
+        </article>
+        <article class="project" data-category="academic" data-pick>
+          <div class="project-meta">
+            <img class="project-icon" src="assets/icons/contact-round.svg" alt="" width="24" height="24">
+            <span>Kontribusi pengembangan</span>
+            <a href="#contact" aria-label="Tanyakan tentang SIMPEG" title="Tanyakan tentang SIMPEG"><img class="icon" src="assets/icons/arrow-up-right.svg" alt=""></a>
+          </div>
+          <h3>SIMPEG</h3>
+          <p class="project-sub">Manajemen kepegawaian</p>
+          <p>Saya ikut mengembangkan Sistem Informasi Manajemen Kepegawaian (SIMPEG) untuk pengelolaan data dan administrasi pegawai.</p>
+        </article>
+        <article class="project" data-category="flutter business">
+          <div class="project-meta">
+            <img class="project-icon" src="assets/icons/store.svg" alt="" width="24" height="24">
+            <a href="#contact" aria-label="Tanyakan tentang Kasir Konter Barang &amp;Jasa" title="Tanyakan tentang Kasir Konter Barang &amp;Jasa"><img class="icon" src="assets/icons/arrow-up-right.svg" alt=""></a>
+          </div>
+          <h3>Kasir Konter Barang &amp;Jasa</h3>
+          <p class="project-sub">Flutter Desktop · SQFlite</p>
+          <p>Kasir untuk konter yang menjual barang sekaligus menerima servis. Transaksi, biaya jasa, dan pencetakan nota tetap berjalan tanpa internet.</p>
+        </article>
+        <article class="project" data-category="web business">
+          <div class="project-meta">
+            <img class="project-icon" src="assets/icons/layers.svg" alt="" width="24" height="24">
+            <a href="#contact" aria-label="Tanyakan tentang KITALAUNDRY" title="Tanyakan tentang KITALAUNDRY"><img class="icon" src="assets/icons/arrow-up-right.svg" alt=""></a>
+          </div>
+          <h3>KITALAUNDRY</h3>
+          <p class="project-sub">Next.js · Tailwind CSS · MySQL</p>
+          <p>Pengelola laundry bisa melacak cucian dari penerimaan hingga siap diambil, mencetak nota, dan merekap omzet.</p>
+        </article>
+        <article class="project" data-category="academic web">
+          <div class="project-meta">
+            <img class="project-icon" src="assets/icons/mail.svg" alt="" width="24" height="24">
+            <a href="#contact" aria-label="Tanyakan tentang Persuratan LLDIKTI &amp;PTS" title="Tanyakan tentang Persuratan LLDIKTI &amp;PTS"><img class="icon" src="assets/icons/arrow-up-right.svg" alt=""></a>
+          </div>
+          <h3>Persuratan LLDIKTI &amp;PTS</h3>
+          <p class="project-sub">CodeIgniter 4 · Node.js · MySQL</p>
+          <p>Saat magang di LLDIKTI Wilayah XVI, saya membangun sistem untuk mencatat surat, mengatur disposisi, dan menelusuri arsip digital.</p>
+        </article>
+        <article class="project" data-category="web health">
+          <div class="project-meta">
+            <img class="project-icon" src="assets/icons/hospital.svg" alt="" width="24" height="24">
+            <a href="#contact" aria-label="Tanyakan tentang Klinik Management System" title="Tanyakan tentang Klinik Management System"><img class="icon" src="assets/icons/arrow-up-right.svg" alt=""></a>
+          </div>
+          <h3>Klinik Management System</h3>
+          <p class="project-sub">Next.js · Supabase · PostgreSQL</p>
+          <p>Sistem klinik yang menghubungkan pendaftaran pasien, antrean poli, rekam medis elektronik, farmasi, dan pembayaran.</p>
+        </article>
+        <article class="project" data-category="automation">
+          <div class="project-meta">
+            <img class="project-icon" src="assets/icons/bot.svg" alt="" width="24" height="24">
+            <a href="#contact" aria-label="Tanyakan tentang CSAI" title="Tanyakan tentang CSAI"><img class="icon" src="assets/icons/arrow-up-right.svg" alt=""></a>
+          </div>
+          <h3>CSAI</h3>
+          <p class="project-sub">Laravel · Node.js · TypeScript</p>
+          <p>Beberapa agen layanan pelanggan bisa bekerja dengan satu nomor WhatsApp. Sistem membagi tiket dan mengatur antrean pesan.</p>
+        </article>
+        <article class="project" data-category="automation">
+          <div class="project-meta">
+            <img class="project-icon" src="assets/icons/code-xml.svg" alt="" width="24" height="24">
+            <a href="#contact" aria-label="Tanyakan tentang WhatsApp Broadcast &amp;Gateway" title="Tanyakan tentang WhatsApp Broadcast &amp;Gateway"><img class="icon" src="assets/icons/arrow-up-right.svg" alt=""></a>
+          </div>
+          <h3>WhatsApp Broadcast &amp;Gateway</h3>
+          <p class="project-sub">Node.js · TypeScript · REST API</p>
+          <p>Platform penjadwalan pesan WhatsApp dengan personalisasi nama penerima dan integrasi melalui REST API.</p>
+        </article>
+        <article class="project" data-category="business flutter">
+          <div class="project-meta">
+            <img class="project-icon" src="assets/icons/shopping-cart.svg" alt="" width="24" height="24">
+            <a href="#contact" aria-label="Tanyakan tentang KYACAFE" title="Tanyakan tentang KYACAFE"><img class="icon" src="assets/icons/arrow-up-right.svg" alt=""></a>
+          </div>
+          <h3>KYACAFE</h3>
+          <p class="project-sub">Flutter · Node.js · TypeScript</p>
+          <p>Kasir mobile untuk kafe dan restoran. Staf bisa mengatur meja, menyinkronkan pesanan, dan mencetak struk melalui Bluetooth.</p>
+        </article>
+        <article class="project" data-category="flutter">
+          <div class="project-meta">
+            <img class="project-icon" src="assets/icons/smartphone.svg" alt="" width="24" height="24">
+            <a href="#contact" aria-label="Tanyakan tentang KYASAFE" title="Tanyakan tentang KYASAFE"><img class="icon" src="assets/icons/arrow-up-right.svg" alt=""></a>
+          </div>
+          <h3>KYASAFE</h3>
+          <p class="project-sub">Flutter · SQFlite</p>
+          <p>Aplikasi keuangan pribadi dengan pencatatan pengeluaran, tabungan, dan grafik arus kas. Data tersimpan di perangkat.</p>
+        </article>
+        <article class="project" data-category="web academic">
+          <div class="project-meta">
+            <img class="project-icon" src="assets/icons/briefcase-business.svg" alt="" width="24" height="24">
+            <a href="#contact" aria-label="Tanyakan tentang Sistem Presensi Karyawan" title="Tanyakan tentang Sistem Presensi Karyawan"><img class="icon" src="assets/icons/arrow-up-right.svg" alt=""></a>
+          </div>
+          <h3>Sistem Presensi Karyawan</h3>
+          <p class="project-sub">Laravel · MySQL · Geolokasi</p>
+          <p>Pencatatan jam masuk dan pulang dengan validasi lokasi atau kode QR, pengajuan cuti, dan rekap kehadiran.</p>
+        </article>
+        <article class="project" data-category="flutter">
+          <div class="project-meta">
+            <img class="project-icon" src="assets/icons/smartphone.svg" alt="" width="24" height="24">
+            <a href="#contact" aria-label="Tanyakan tentang Aplikasi Arisan Digital" title="Tanyakan tentang Aplikasi Arisan Digital"><img class="icon" src="assets/icons/arrow-up-right.svg" alt=""></a>
+          </div>
+          <h3>Aplikasi Arisan Digital</h3>
+          <p class="project-sub">Flutter · SQFlite</p>
+          <p>Pengurus bisa mencatat anggota, memeriksa riwayat iuran, dan mengundi pemenang langsung di ponsel tanpa koneksi internet.</p>
+        </article>
+        <article class="project" data-category="web academic">
+          <div class="project-meta">
+            <img class="project-icon" src="assets/icons/graduation-cap.svg" alt="" width="24" height="24">
+            <a href="#contact" aria-label="Tanyakan tentang Modul Kuesioner SIAKAD" title="Tanyakan tentang Modul Kuesioner SIAKAD"><img class="icon" src="assets/icons/arrow-up-right.svg" alt=""></a>
+          </div>
+          <h3>Modul Kuesioner SIAKAD</h3>
+          <p class="project-sub">PHP · MySQL · Politeknik Gorontalo</p>
+          <p>Modul tugas akhir yang mengumpulkan evaluasi dosen dan kepuasan mahasiswa serta merekap nilai di sistem akademik kampus.</p>
+        </article>
+        <article class="project" data-category="automation academic">
+          <div class="project-meta">
+            <img class="project-icon" src="assets/icons/cpu.svg" alt="" width="24" height="24">
+            <a href="#contact" aria-label="Tanyakan tentang Presensi Mahasiswa RFID" title="Tanyakan tentang Presensi Mahasiswa RFID"><img class="icon" src="assets/icons/arrow-up-right.svg" alt=""></a>
+          </div>
+          <h3>Presensi Mahasiswa RFID</h3>
+          <p class="project-sub">RFID · Mikrokontroler · IoT</p>
+          <p>Mahasiswa cukup menempelkan kartu untuk mencatat kehadiran. Alat pembaca mengirimkan waktu presensi ke server.</p>
+        </article>
+        <article class="project" data-category="web business academic">
+          <div class="project-meta">
+            <img class="project-icon" src="assets/icons/panels-top-left.svg" alt="" width="24" height="24">
+            <a href="#contact" aria-label="Tanyakan tentang Pemesanan Alat Camping" title="Tanyakan tentang Pemesanan Alat Camping"><img class="icon" src="assets/icons/arrow-up-right.svg" alt=""></a>
+          </div>
+          <h3>Pemesanan Alat Camping</h3>
+          <p class="project-sub">Web · MySQL</p>
+          <p>Penyewa bisa melihat katalog perlengkapan, mengecek tanggal ketersediaan, dan memperkirakan biaya sewa.</p>
+        </article>
+        <article class="project" data-category="web academic">
+          <div class="project-meta">
+            <img class="project-icon" src="assets/icons/database.svg" alt="" width="24" height="24">
+            <a href="#contact" aria-label="Tanyakan tentang Aplikasi Informasi Tanaman" title="Tanyakan tentang Aplikasi Informasi Tanaman"><img class="icon" src="assets/icons/arrow-up-right.svg" alt=""></a>
+          </div>
+          <h3>Aplikasi Informasi Tanaman</h3>
+          <p class="project-sub">Web · Mobile</p>
+          <p>Katalog tanaman hias dan obat dengan pencarian berdasarkan kategori, panduan penyiraman, dan cara mencegah hama.</p>
+        </article>
+      </div>
+      <button type="button" class="button outline more" id="more-projects" hidden>Lihat karya lainnya <img class="icon" src="assets/icons/arrow-down.svg" alt=""></button>
+    </section>
+
+    <div class="profile-area">
+      <section class="wrap split section" id="about" aria-labelledby="about-title">
+        <div>
+          <h2 id="about-title">Tentang saya<span class="accent">.</span></h2>
+          <p class="location"><img class="icon" src="assets/icons/map-pin.svg" alt=""> Gorontalo, Indonesia</p>
+        </div>
+        <div class="bio">
+          <p>Saya Lamin H. Datau, juga dikenal sebagai <strong>Dev.Minjeey</strong>. Pekerjaan saya sering dimulai dari pertanyaan sederhana. Bagaimana kasir tetap bisa melayani pembeli saat internet putus? Bagaimana petugas klinik bisa melihat antrean yang sama dengan dokter?</p>
+          <p>Sebagai Junior Fullstack Developer, saya mengerjakan antarmuka, API, basis data, hingga pemasangan aplikasi di server. Di <a href="#kyacodetech">KYACODETECH</a>, saya juga menangani perbaikan perangkat elektronik.</p>
+          <details>
+            <summary>Teknologi yang saya gunakan <img class="icon" src="assets/icons/chevron-down.svg" alt=""></summary>
+            <dl class="tech-details">
+              <dt>Web &amp; antarmuka</dt><dd>Next.js, TypeScript, JavaScript, Tailwind CSS, Bootstrap</dd>
+              <dt>Mobile &amp; desktop</dt><dd>Flutter, Java Swing, Electron</dd>
+              <dt>Backend &amp; API</dt><dd>Laravel, PHP, CodeIgniter 4, Node.js, Redis</dd>
+              <dt>Basis data</dt><dd>Supabase, PostgreSQL, MySQL, MariaDB, SQFlite</dd>
+            </dl>
+          </details>
+        </div>
+      </section>
+
+      <section class="wrap split section" id="experience" aria-labelledby="experience-title">
+        <h2 id="experience-title">Pengalaman<span class="accent">.</span></h2>
+        <div class="timeline">
+          <details open>
+            <summary>
+              <span><small>Sekarang</small>KYACODETECH<b>Pendiri &amp; Lead Tech Specialist</b></span>
+              <img class="icon" src="assets/icons/chevron-down.svg" alt="">
+            </summary>
+            <p>Saya merintis dan mengelola studio pengembangan aplikasi dan servis elektronik untuk pelanggan di Gorontalo. Proyeknya mencakup kasir desktop, aplikasi Flutter, web, dan otomasi WhatsApp.</p>
+          </details>
+          <details>
+            <summary>
+              <span><small>Sep 2024 – Jun 2026</small>PT Klikdata Indonesia<b>Programmer aplikasi klinik</b></span>
+              <img class="icon" src="assets/icons/chevron-down.svg" alt="">
+            </summary>
+            <p>Saya mengembangkan modul pendaftaran, antrean, rekam medis, apotek, dan pembayaran dengan Next.js, Tailwind CSS, Supabase, dan PostgreSQL.</p>
+          </details>
+          <details>
+            <summary>
+              <span><small>Nov 2023 – Sep 2024</small>PT Klikdigital Teknologi<b>Programmer &amp; DevOps</b></span>
+              <img class="icon" src="assets/icons/chevron-down.svg" alt="">
+            </summary>
+            <p>Saya mengembangkan aplikasi web dan desktop, memasang aplikasi di server produksi, serta mengintegrasikan bot layanan pelanggan WhatsApp CSAI dengan Node.js, Laravel, Redis, Electron, dan MySQL.</p>
+          </details>
+          <details>
+            <summary>
+              <span><small>Magang</small>LLDIKTI Wilayah XVI<b>Programmer aplikasi persuratan</b></span>
+              <img class="icon" src="assets/icons/chevron-down.svg" alt="">
+            </summary>
+            <p>Saya membangun sistem persuratan internal dan perguruan tinggi swasta untuk wilayah Gorontalo, Sulawesi Utara, dan Sulawesi Tengah dengan CodeIgniter 4, Node.js, dan MySQL.</p>
+          </details>
+          <details>
+            <summary>
+              <span><small>Pendidikan</small>Politeknik Gorontalo<b>Tugas akhir &amp; kolaborasi</b></span>
+              <img class="icon" src="assets/icons/chevron-down.svg" alt="">
+            </summary>
+            <p>Saya membuat modul evaluasi dosen di SIAKAD sebagai tugas akhir. Bersama rekan mahasiswa, saya juga mengerjakan presensi RFID, katalog tanaman, dan aplikasi penyewaan peralatan berkemah.</p>
+          </details>
+        </div>
+      </section>
+    </div>
+
+    <section class="section wrap" id="kyacodetech" aria-labelledby="services-title">
+      <div class="eyebrow">KYACODETECH</div>
+      <h2 id="services-title">Layanan saya<span class="accent">.</span></h2>
+      <div class="services">
+        <article>
+          <img src="assets/icons/code-xml.svg" alt="" width="36" height="36">
+          <h3>Pengembangan aplikasi</h3>
+          <p>Saya membuat dan mengembangkan aplikasi web, mobile, dan desktop sesuai alur kerja Anda, termasuk sistem kasir, integrasi API, dan otomasi WhatsApp.</p>
+          <a class="text-link" href="https://wa.me/6282271305463?text=Halo%20Lamin%2C%20saya%20ingin%20berdiskusi%20tentang%20pengembangan%20aplikasi." target="_blank" rel="noopener noreferrer">Diskusikan aplikasi <img class="icon" src="assets/icons/arrow-up-right.svg" alt=""></a>
+        </article>
+        <article>
+          <img src="assets/icons/cpu.svg" alt="" width="36" height="36">
+          <h3>Servis elektronik</h3>
+          <p>Saya memeriksa kerusakan dan memperbaiki ponsel, komputer, laptop, perangkat audio, dan kulkas. Ceritakan gejala yang muncul beserta jenis perangkatnya.</p>
+          <a class="text-link" href="https://wa.me/6282271305463?text=Halo%20Lamin%2C%20saya%20ingin%20berkonsultasi%20tentang%20servis%20elektronik." target="_blank" rel="noopener noreferrer">Konsultasi servis <img class="icon" src="assets/icons/arrow-up-right.svg" alt=""></a>
+        </article>
       </div>
     </section>
 
-    <!-- Contact & Personal Connection Section -->
-    <section class="py-5" id="contact">
-      <div class="container px-4 px-lg-5">
-        <div class="text-center reveal mb-5">
-          <span class="section-header-tag">Get in Touch</span>
-          <h2 class="section-title">Mari Terhubung Langsung</h2>
-          <p class="section-desc">
-            Punya ide aplikasi, kebutuhan konsultasi Fullstack, atau ingin berkonsultasi seputar servis elektronik di
-            KYACODETECH? Pintu diskusi selalu terbuka.
-          </p>
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="wrap section split">
+        <div>
+          <h2 id="contact-title">Mari terhubung<span class="accent">.</span></h2>
+          <p>Ingin mencoba KYAPOS3, membahas ide aplikasi, atau berkonsultasi tentang perangkat Anda?</p>
+          <ul class="channels">
+            <li><a href="https://wa.me/6282271305463" target="_blank" rel="noopener noreferrer"><img class="icon" src="assets/icons/whatsapp.svg" alt="WhatsApp">0822-7130-5463</a></li>
+            <li>
+              <a href="mailto:laminhdataulamin2@gmail.com" id="email"><img class="icon" src="assets/icons/mail.svg" alt="Email">laminhdataulamin2@gmail.com</a>
+              <button class="icon-button" type="button" id="copyEmailBtn" aria-label="Salin email" title="Salin email" hidden><img class="icon" src="assets/icons/copy.svg" alt=""></button>
+            </li>
+            <li><a href="https://github.com/laminhdatau" target="_blank" rel="noopener noreferrer"><img class="icon" src="assets/icons/github.svg" alt="GitHub">laminhdatau</a></li>
+          </ul>
+          <span id="copy-status" role="status"></span>
         </div>
-
-        <div class="row g-5 align-items-start">
-          <!-- Left: Personal Direct Access -->
-          <div class="col-lg-5 reveal">
-            <h3 class="fw-bold fs-4 text-dark mb-4">Akses Kontak Pribadi</h3>
-
-            <!-- WhatsApp Quick Card -->
-            <a href="https://wa.me/6282271305463?text=Halo%20Lamin%20H.%20Datau,%20saya%20tertarik%20berdiskusi%20dengan%20Anda."
-              target="_blank" rel="noopener noreferrer" class="quick-connect-btn">
-              <div class="quick-connect-icon icon-wa-dark">
-                <i class="bi bi-whatsapp"></i>
-              </div>
-              <div>
-                <div class="text-muted small">WhatsApp Langsung (Fast Response)</div>
-                <div class="fw-bold fs-5 text-dark">0822-7130-5463</div>
-                <div class="small text-emerald fw-semibold">Klik untuk Langsung Chat</div>
-              </div>
-            </a>
-
-            <!-- Email Quick Card -->
-            <a href="mailto:laminhdataulamin2@gmail.com" class="quick-connect-btn">
-              <div class="quick-connect-icon icon-email-dark">
-                <i class="bi bi-envelope-at"></i>
-              </div>
-              <div>
-                <div class="text-muted small">Surat Elektronik (Email)</div>
-                <div class="fw-bold fs-6 text-dark" style="word-break: break-all;">laminhdataulamin2@gmail.com</div>
-                <div class="small text-primary fw-semibold">Klik untuk Kirim Email</div>
-              </div>
-            </a>
-
-            <!-- GitHub Quick Card -->
-            <a href="https://github.com/laminhdatau" target="_blank" rel="noopener noreferrer"
-              class="quick-connect-btn">
-              <div class="quick-connect-icon icon-github-dark">
-                <i class="bi bi-github"></i>
-              </div>
-              <div>
-                <div class="text-muted small">Repositori Kode &bull; Profil Developer</div>
-                <div class="fw-bold fs-5 text-dark">github.com/laminhdatau</div>
-                <div class="small text-secondary fw-semibold">Kunjungi Portofolio Kode</div>
-              </div>
-            </a>
-
-            <!-- Location info -->
-            <div class="mt-4 p-3 rounded-4 bg-white border d-flex align-items-center gap-3 shadow-sm">
-              <div class="text-primary fs-4">
-                <i class="bi bi-geo-alt-fill"></i>
-              </div>
-              <div>
-                <div class="fw-bold text-dark fs-6">Gorontalo, Indonesia</div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Right: Interactive Message Composer -->
-          <div class="col-lg-7 reveal reveal-delay-1">
-            <div class="bento-card">
-              <h3 class="fw-bold fs-4 text-dark mb-2">Kirim Pesan Cepat</h3>
-              <p class="text-secondary small mb-4">
-                Pesan Anda akan otomatis disusun dengan rapi dan langsung membuka WhatsApp saya
-                (<strong>0822-7130-5463</strong>).
-              </p>
-
-              <div id="formFeedback" class="d-none"></div>
-
-              <form id="directContactForm">
-                <div class="row g-3 mb-3">
-                  <div class="col-md-6">
-                    <label for="formName" class="form-label small fw-bold text-dark">Nama Anda *</label>
-                    <input type="text" class="form-control input-obsidian" id="formName"
-                      placeholder="Contoh: Budi Pratama" required />
-                  </div>
-                  <div class="col-md-6">
-                    <label for="formEmail" class="form-label small fw-bold text-dark">Email Anda *</label>
-                    <input type="email" class="form-control input-obsidian" id="formEmail" placeholder="nama@email.com"
-                      required />
-                  </div>
-                </div>
-
-                <div class="mb-3">
-                  <label for="formServiceType" class="form-label small fw-bold text-dark">Topik Diskusi *</label>
-                  <select class="form-select input-obsidian" id="formServiceType">
-                    <option value="Pembuatan Aplikasi Web &amp; Mobile (KYACODETECH)">Pembuatan Aplikasi Web &amp;
-                      Mobile (KYACODETECH)</option>
-                    <option value="Aplikasi Desktop Kasir POS (KYACODETECH)">Aplikasi Desktop Kasir POS (KYACODETECH)
-                    </option>
-                    <option value="Automasi WhatsApp CSAI &amp; Bot">Automasi WhatsApp CSAI &amp; Bot</option>
-                    <option value="Konsultasi Servis Elektronik (KYACODETECH)">Konsultasi Servis Elektronik
-                      (KYACODETECH)</option>
-                    <option value="Peluang Kerja Sama / Kolaborasi">Peluang Kerja Sama / Kolaborasi</option>
-                    <option value="Lainnya">Lainnya</option>
-                  </select>
-                </div>
-
-                <div class="mb-4">
-                  <label for="formMessage" class="form-label small fw-bold text-dark">Pesan atau Kebutuhan Anda
-                    *</label>
-                  <textarea class="form-control input-obsidian" id="formMessage" rows="4"
-                    placeholder="Ceritakan rencana proyek atau kendala perangkat elektronik Anda di sini..."
-                    required></textarea>
-                </div>
-
-                <div class="d-grid">
-                  <button type="submit" class="btn btn-personal-cta justify-content-center py-3 fs-6">
-                    <i class="bi bi-whatsapp fs-5"></i>
-                    <span>Kirim Pesan ke WhatsApp Lamin (0822-7130-5463)</span>
-                  </button>
-                </div>
-              </form>
-            </div>
-          </div>
-        </div>
+        <form id="directContactForm" action="https://wa.me/6282271305463" method="get" target="_blank" rel="noopener noreferrer" hidden>
+          <label>Nama<input id="formName" autocomplete="name" placeholder="Nama Anda" maxlength="80" required pattern=".*\S.*"></label>
+          <label>Email<input id="formEmail" autocomplete="email" type="email" placeholder="nama@email.com" maxlength="180" required></label>
+          <label class="wide">Topik
+            <select id="formServiceType">
+              <option>Pengembangan aplikasi web atau mobile</option>
+              <option>KYAPOS3 gratis</option>
+              <option>Aplikasi kasir desktop</option>
+              <option>Otomasi WhatsApp dan CSAI</option>
+              <option>Servis elektronik</option>
+              <option>Kerja sama</option>
+              <option>Proyek portofolio</option>
+              <option>Lainnya</option>
+            </select>
+          </label>
+          <label class="wide">Pesan<textarea id="formMessage" placeholder="Ceritakan kebutuhan Anda…" maxlength="1000" rows="4" required></textarea></label>
+          <input type="hidden" name="text" id="whatsapp-text">
+          <button type="submit" class="button primary">Lanjut ke WhatsApp <img class="icon" src="assets/icons/arrow-up-right.svg" alt=""></button>
+          <p class="wide hint">Anda bisa meninjau pesan di WhatsApp sebelum mengirimnya.</p>
+        </form>
       </div>
     </section>
   </main>
 
-  <!-- Footer (Fresh White Style) -->
-  <footer class="py-5 bg-white border-top">
-    <div class="container px-4 px-lg-5">
-      <div class="row align-items-center justify-content-between gy-4">
-        <div class="col-md-6 text-center text-md-start">
-          <div class="fw-bold text-dark fs-4 mb-1">
-            &lt;Lamin H. Datau /&gt;
-          </div>
-          <p class="small text-muted mb-0">
-            Dev.Minjeey &bull; Founder of KYACODETECH (Jasa Pembuatan Aplikasi &amp; Servis Elektronik).
-          </p>
-        </div>
-        <div class="col-md-6 text-center text-md-end">
-          <div class="d-inline-flex gap-2">
-            <a href="https://github.com/laminhdatau" target="_blank" rel="noopener noreferrer"
-              class="btn btn-light border rounded-circle p-2 shadow-sm" title="GitHub">
-              <i class="bi bi-github text-dark"></i>
-            </a>
-            <a href="https://wa.me/6282271305463" target="_blank" rel="noopener noreferrer"
-              class="btn btn-light border rounded-circle p-2 shadow-sm" title="WhatsApp">
-              <i class="bi bi-whatsapp text-success"></i>
-            </a>
-            <a href="mailto:laminhdataulamin2@gmail.com" class="btn btn-light border rounded-circle p-2 shadow-sm"
-              title="Email">
-              <i class="bi bi-envelope text-primary"></i>
-            </a>
-          </div>
-        </div>
-      </div>
+  <footer>
+    <div class="wrap">
+      <span>© <span id="year">2026</span> Lamin H. Datau</span>
+      <a href="#top">Kembali ke atas <img class="icon" src="assets/icons/arrow-up.svg" alt=""></a>
     </div>
   </footer>
+  <a class="icon-button" id="backToTopBtn" href="#top" aria-label="Kembali ke atas" hidden><img class="icon" src="assets/icons/arrow-up.svg" alt=""></a>
 
-  <!-- Floating Back to Top Button -->
-  <button class="btn-back-to-top" id="backToTopBtn" aria-label="Kembali ke atas">
-    <i class="bi bi-arrow-up"></i>
-  </button>
-
-  <!-- Floating Copy Toast Notification -->
-  <div class="copy-toast" id="copyToast">
-    <i class="bi bi-check-circle-fill text-primary"></i>
-    <span>Email laminhdataulamin2@gmail.com berhasil disalin!</span>
-  </div>
-
-  <!-- Bootstrap Bundle JS (includes Popper) -->
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
-
-  <!-- Custom Portfolio Script -->
-  <script src="js/scripts.js"></script>
+  <dialog id="gallery" aria-labelledby="gallery-title">
+    <div class="gallery-head">
+      <h2 id="gallery-title" aria-live="polite">KYAPOS3</h2>
+      <button type="button" class="icon-button" id="close-gallery" aria-label="Tutup galeri" autofocus><img class="icon" src="assets/icons/x.svg" alt=""></button>
+    </div>
+    <div class="gallery-view" tabindex="0" role="region" aria-label="Tampilan aplikasi KYAPOS3"><img alt=""></div>
+    <div class="gallery-controls">
+      <button type="button" class="icon-button" id="prev" aria-label="Gambar sebelumnya"><img class="icon" src="assets/icons/chevron-left.svg" alt=""></button>
+      <button type="button" id="zoom" aria-pressed="false">Ukuran asli</button>
+      <button type="button" class="icon-button" id="next" aria-label="Gambar berikutnya"><img class="icon" src="assets/icons/chevron-right.svg" alt=""></button>
+    </div>
+  </dialog>
 </body>
-
 </html>
