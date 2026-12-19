@@ -1,189 +1,194 @@
-/**
- * Lamin H. Datau (Dev.Minjeey) — Obsidian Developer Personal Brand
- * Interactive Scripts
- */
+"use strict";
 
-document.addEventListener('DOMContentLoaded', () => {
-  // 1. Navbar Scrolled State
-  const navbar = document.getElementById('mainNavbar');
-  const backToTopBtn = document.getElementById('backToTopBtn');
+const menu = document.querySelector("#menu-toggle");
+const nav = document.querySelector("#navigation");
+const header = document.querySelector(".site-header");
+const backToTop = document.querySelector("#backToTopBtn");
+const contact = document.querySelector("#contact");
+const links = [...document.querySelectorAll("#navigation a, .contact-button")];
+const sections = links.map(link => document.querySelector(link.hash));
 
-  const handleScroll = () => {
-    const scrollY = window.scrollY;
+function setMenu(open) {
+  menu.setAttribute("aria-expanded", String(open));
+  menu.querySelector("img").src = open ? "assets/icons/x.svg" : "assets/icons/menu.svg";
+}
 
-    if (scrollY > 40) {
-      navbar?.classList.add('scrolled');
-    } else {
-      navbar?.classList.remove('scrolled');
-    }
+menu.hidden = false;
+menu.addEventListener("click", () => setMenu(menu.getAttribute("aria-expanded") !== "true"));
+document.addEventListener("click", event => {
+  if (!menu.contains(event.target) && menu.getAttribute("aria-expanded") === "true") setMenu(false);
+});
+document.addEventListener("focusin", event => {
+  if (!header.contains(event.target) && menu.getAttribute("aria-expanded") === "true") setMenu(false);
+});
+document.addEventListener("keydown", event => {
+  if (event.key === "Escape" && menu.getAttribute("aria-expanded") === "true") {
+    setMenu(false);
+    menu.focus();
+  }
+});
+matchMedia("(max-width: 920px)").addEventListener("change", () => setMenu(false));
 
-    if (scrollY > 400) {
-      backToTopBtn?.classList.add('show');
-    } else {
-      backToTopBtn?.classList.remove('show');
-    }
-  };
-
-  window.addEventListener('scroll', handleScroll, { passive: true });
-  handleScroll();
-
-  // 2. Back to top button
-  backToTopBtn?.addEventListener('click', () => {
-    window.scrollTo({
-      top: 0,
-      behavior: 'smooth'
-    });
+function updateNavigation() {
+  const marker = header.offsetHeight + 70;
+  const atBottom = window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 3;
+  let active = 0;
+  sections.forEach((section, index) => {
+    if (section.getBoundingClientRect().top <= marker || atBottom) active = index;
   });
-
-  // 3. Auto-close mobile menu on nav link click
-  const navLinks = document.querySelectorAll('.navbar-nav .nav-link, .btn-personal-cta');
-  const navbarCollapse = document.getElementById('navbarSupportedContent');
-
-  navLinks.forEach((link) => {
-    link.addEventListener('click', () => {
-      if (navbarCollapse && navbarCollapse.classList.contains('show')) {
-        if (typeof bootstrap !== 'undefined' && bootstrap.Collapse) {
-          const bsCollapse = bootstrap.Collapse.getInstance(navbarCollapse) || new bootstrap.Collapse(navbarCollapse, { toggle: false });
-          bsCollapse.hide();
-        } else {
-          navbarCollapse.classList.remove('show');
-        }
-      }
-    });
+  links.forEach((link, index) => {
+    if (index === active) link.setAttribute("aria-current", "location");
+    else link.removeAttribute("aria-current");
   });
+  backToTop.hidden = window.scrollY < 600 || contact.getBoundingClientRect().top < window.innerHeight;
+}
 
-  // 4. ScrollSpy: Highlight active navbar item
-  const sections = document.querySelectorAll('section[id], header[id]');
-  const spyLinks = document.querySelectorAll('.navbar-nav .nav-link');
+window.addEventListener("scroll", updateNavigation, { passive: true });
+window.addEventListener("resize", updateNavigation);
+updateNavigation();
 
-  const scrollSpy = () => {
-    const scrollPosition = window.scrollY + 140;
+// Filtering enhances the static list. All work is readable without JavaScript.
+const projectSection = document.querySelector("#projects");
+const projectHeading = document.querySelector("#projects-title span");
+const allButton = document.querySelector("#all-projects");
+const moreButton = document.querySelector("#more-projects");
+const filters = document.querySelector("#filters");
+const projects = [...projectSection.querySelectorAll("[data-category]")];
+const picks = projects.filter(item => item.matches(".featured, [data-pick]"));
 
-    sections.forEach((section) => {
-      const top = section.offsetTop;
-      const height = section.offsetHeight;
-      const id = section.getAttribute('id');
-
-      if (scrollPosition >= top && scrollPosition < top + height) {
-        spyLinks.forEach((link) => {
-          link.classList.remove('active');
-          if (link.getAttribute('href') === `#${id}`) {
-            link.classList.add('active');
-          }
-        });
-      }
-    });
-  };
-
-  window.addEventListener('scroll', scrollSpy, { passive: true });
-  scrollSpy();
-
-  // 5. Scroll Reveal with IntersectionObserver
-  const revealElements = document.querySelectorAll('.reveal');
-
-  if ('IntersectionObserver' in window) {
-    const revealObserver = new IntersectionObserver(
-      (entries, observer) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('active');
-            observer.unobserve(entry.target);
-          }
-        });
-      },
-      {
-        root: null,
-        rootMargin: '0px 0px -40px 0px',
-        threshold: 0.12
-      }
-    );
-
-    revealElements.forEach((el) => revealObserver.observe(el));
-  } else {
-    revealElements.forEach((el) => el.classList.add('active'));
+function filterWork(filter) {
+  let count = 0;
+  for (const item of projects) {
+    const match = filter === "all" || item.dataset.category.split(" ").includes(filter);
+    item.hidden = filter === "picks" ? !picks.includes(item) : !match;
+    if (!item.hidden) count++;
   }
-
-  // 6. Copy Email to Clipboard helper
-  const copyEmailBtn = document.getElementById('copyEmailBtn');
-  const copyToast = document.getElementById('copyToast');
-
-  if (copyEmailBtn && copyToast) {
-    copyEmailBtn.addEventListener('click', (e) => {
-      e.preventDefault();
-      const email = 'laminhdataulamin2@gmail.com';
-      navigator.clipboard.writeText(email).then(() => {
-        copyToast.classList.add('show');
-        setTimeout(() => {
-          copyToast.classList.remove('show');
-        }, 2500);
-      }).catch(() => {
-        prompt('Salin email saya:', email);
-      });
-    });
+  for (const button of filters.children) {
+    button.setAttribute("aria-pressed", String(button.dataset.filter === filter));
   }
+  document.querySelector("#result-count").textContent = count + " karya ditampilkan.";
+}
 
-  // 7. Interactive Contact Form -> WhatsApp Direct Message
-  const contactForm = document.getElementById('directContactForm');
-  if (contactForm) {
-    contactForm.addEventListener('submit', (e) => {
-      e.preventDefault();
+function showCollection(expanded) {
+  allButton.hidden = false;
+  allButton.setAttribute("aria-expanded", String(expanded));
+  allButton.querySelector("span").textContent = expanded
+    ? "Kembali ke pilihan"
+    : "Lihat semua karya (" + projects.length + ")";
+  projectHeading.textContent = expanded ? "Semua karya" : "Karya pilihan";
+  filters.hidden = !expanded;
+  moreButton.hidden = expanded;
+  filterWork(expanded ? "all" : "picks");
+}
 
-      const name = document.getElementById('formName')?.value.trim();
-      const email = document.getElementById('formEmail')?.value.trim();
-      const serviceType = document.getElementById('formServiceType')?.value || 'Diskusi Project Fullstack';
-      const message = document.getElementById('formMessage')?.value.trim();
+allButton.addEventListener("click", () => {
+  showCollection(filters.hidden);
+  projectSection.scrollIntoView();
+});
+moreButton.addEventListener("click", () => {
+  showCollection(true);
+  filters.firstElementChild.focus({ preventScroll: true });
+  projectSection.scrollIntoView();
+});
+filters.addEventListener("click", event => {
+  const button = event.target.closest("[data-filter]");
+  if (button) filterWork(button.dataset.filter);
+});
+showCollection(false);
 
-      if (!name || !email || !message) {
-        alert('Mohon lengkapi Nama, Email, dan Pesan Anda.');
-        return;
-      }
+// The gallery and inline preview share the same two screenshots and captions.
+const previews = [...document.querySelectorAll(".preview-link")];
+const tabs = [...document.querySelectorAll(".switch button")];
+const gallery = document.querySelector("#gallery");
+const viewer = gallery.querySelector(".gallery-view");
+const fullImage = viewer.querySelector("img");
+const zoom = document.querySelector("#zoom");
+let current = 0;
 
-      // Format WhatsApp message text
-      const waText = encodeURIComponent(
-        `Halo Lamin H. Datau (Dev.Minjeey),\n\nNama: ${name}\nEmail: ${email}\nTopik/Kebutuhan: ${serviceType}\n\nPesan:\n${message}`
-      );
+function setZoom(zoomed) {
+  viewer.classList.toggle("zoomed", zoomed);
+  zoom.setAttribute("aria-pressed", String(zoomed));
+  zoom.textContent = zoomed ? "Sesuaikan layar" : "Ukuran asli";
+  viewer.scrollTo(0, 0);
+}
 
-      const waNumber = '6282271305463';
-      const waUrl = `https://wa.me/${waNumber}?text=${waText}`;
+function showSlide(index) {
+  current = (index + previews.length) % previews.length;
+  previews.forEach((link, i) => {
+    link.hidden = i !== current;
+    tabs[i].setAttribute("aria-pressed", String(i === current));
+  });
+  gallery.querySelector("h2").textContent = "KYAPOS3 · " + tabs[current].textContent.trim();
+  const image = previews[current].querySelector("img");
+  fullImage.src = image.src;
+  fullImage.alt = image.alt;
+  setZoom(false);
+}
 
-      // Temporary visual confirmation
-      const formAlert = document.getElementById('formFeedback');
-      if (formAlert) {
-        formAlert.classList.remove('d-none');
-        formAlert.innerHTML = `
-          <div class="alert alert-dark border-info text-info d-flex align-items-center mb-4" role="alert">
-            <i class="bi bi-whatsapp me-2 fs-5"></i>
-            <div>Membuka WhatsApp untuk mengirim pesan langsung ke Lamin...</div>
-          </div>
-        `;
-      }
+document.querySelector(".preview-tools").hidden = false;
+tabs.forEach((button, index) => button.addEventListener("click", () => showSlide(index)));
+document.querySelector("#expand").addEventListener("click", () => previews[current].click());
+previews.forEach(link => link.addEventListener("click", event => {
+  if (typeof gallery.showModal !== "function" || event.ctrlKey || event.metaKey || event.shiftKey) return;
+  event.preventDefault();
+  gallery.showModal();
+}));
+gallery.addEventListener("close", () => {
+  setZoom(false);
+  if (document.activeElement === document.body) previews[current].focus({ preventScroll: true });
+});
+document.querySelector("#close-gallery").addEventListener("click", () => gallery.close());
+document.querySelector("#prev").addEventListener("click", () => showSlide(current - 1));
+document.querySelector("#next").addEventListener("click", () => showSlide(current + 1));
+zoom.addEventListener("click", () => setZoom(!viewer.classList.contains("zoomed")));
+fullImage.addEventListener("click", () => zoom.click());
+gallery.addEventListener("keydown", event => {
+  if (viewer.classList.contains("zoomed")) return;
+  if (event.key === "ArrowLeft") showSlide(current - 1);
+  if (event.key === "ArrowRight") showSlide(current + 1);
+});
+showSlide(0);
 
-      setTimeout(() => {
-        window.open(waUrl, '_blank');
-      }, 500);
-    });
-  }
-
-  // 8. Project Category Filter
-  const filterBtns = document.querySelectorAll('.btn-filter');
-  const projectCols = document.querySelectorAll('.project-item-col');
-
-  filterBtns.forEach((btn) => {
-    btn.addEventListener('click', () => {
-      filterBtns.forEach((b) => b.classList.remove('active'));
-      btn.classList.add('active');
-
-      const filterValue = btn.getAttribute('data-filter');
-
-      projectCols.forEach((col) => {
-        const cat = col.getAttribute('data-category') || '';
-        if (filterValue === 'all' || cat.includes(filterValue)) {
-          col.classList.remove('d-none-filter');
-          col.classList.add('active');
-        } else {
-          col.classList.add('d-none-filter');
-        }
-      });
-    });
+// Set the topic without replacing anything the visitor already typed.
+const form = document.querySelector("#directContactForm");
+const topic = document.querySelector("#formServiceType");
+const projectOption = [...topic.options].find(option => option.value === "Proyek portofolio");
+const message = document.querySelector("#formMessage");
+form.hidden = false;
+document.querySelectorAll(".project a").forEach(link => {
+  link.addEventListener("click", () => {
+    const name = link.closest(".project").querySelector("h3").textContent;
+    projectOption.textContent = "Proyek " + name;
+    projectOption.selected = true;
   });
 });
+message.addEventListener("input", () => message.setCustomValidity(""));
+form.addEventListener("submit", event => {
+  if (!message.value.trim()) {
+    event.preventDefault();
+    message.setCustomValidity("Tuliskan pesan Anda.");
+    message.reportValidity();
+    return;
+  }
+  const name = document.querySelector("#formName").value.trim();
+  const email = document.querySelector("#formEmail").value.trim();
+  document.querySelector("#whatsapp-text").value =
+    `Halo Lamin, saya ${name}.\nEmail: ${email}\nTopik: ${topic.value}\n\n${message.value.trim()}`;
+});
+
+const copyEmail = document.querySelector("#copyEmailBtn");
+const copyStatus = document.querySelector("#copy-status");
+let copyTimer;
+copyEmail.hidden = false;
+copyEmail.addEventListener("click", async () => {
+  const email = document.querySelector("#email").textContent.trim();
+  try {
+    await navigator.clipboard.writeText(email);
+    copyStatus.textContent = "Alamat email disalin.";
+    clearTimeout(copyTimer);
+    copyTimer = setTimeout(() => { copyStatus.textContent = ""; }, 2600);
+  } catch {
+    window.prompt("Salin alamat email ini", email);
+  }
+});
+document.querySelector("#year").textContent = new Date().getFullYear().toString();
