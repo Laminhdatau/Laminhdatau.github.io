@@ -108,7 +108,8 @@ let current = 0;
 function setZoom(zoomed) {
   viewer.classList.toggle("zoomed", zoomed);
   zoom.setAttribute("aria-pressed", String(zoomed));
-  zoom.textContent = zoomed ? "Sesuaikan layar" : "Ukuran asli";
+  zoom.querySelector("span").textContent = zoomed ? "Sesuaikan layar" : "Ukuran asli";
+  zoom.querySelector("img").src = zoomed ? "assets/icons/zoom-out.svg" : "assets/icons/zoom-in.svg";
   viewer.scrollTo(0, 0);
 }
 
@@ -184,9 +185,13 @@ copyEmail.addEventListener("click", async () => {
   const email = document.querySelector("#email").textContent.trim();
   try {
     await navigator.clipboard.writeText(email);
+    copyEmail.querySelector("img").src = "assets/icons/check.svg";
     copyStatus.textContent = "Alamat email disalin.";
     clearTimeout(copyTimer);
-    copyTimer = setTimeout(() => { copyStatus.textContent = ""; }, 2600);
+    copyTimer = setTimeout(() => {
+      copyEmail.querySelector("img").src = "assets/icons/copy.svg";
+      copyStatus.textContent = "";
+    }, 2600);
   } catch {
     window.prompt("Salin alamat email ini", email);
   }
